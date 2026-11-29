@@ -14,6 +14,7 @@ MCP server that helps AI agents pick an API provider (LLM inference, scraping, p
 - convert_units: convert length, mass, volume, area, speed, data, time and temperature units
 - convert_currency: central bank reference rates via frankfurter.dev, information only
 - check_url: check whether a public URL resolves (status, redirects, content type, title; shares the 30 per day limit)
+- page_meta: title, description, canonical, language, Open Graph, headings, feeds and link counts of a public page (30 per IP per day, shared)
 
 ## Use
 ```json
