@@ -302,6 +302,57 @@ export async function handleCheckUrl(req, u) {
   return J({ url: t.href, resolves: r.status < 400, status: r.status, final_url: cur.href, redirects: chain, content_type: ct.split(";")[0] || null, title, ms: Date.now() - t0, checked_at: new Date().toISOString(), remaining_today: rl.remaining });
 }
 
+
+export async function handlePageMeta(req, u) {
+  let target = u.searchParams.get("url");
+  if (!target && req.method === "POST") { try { target = (await req.json()).url; } catch (e) {} }
+  if (!target) return J({ usage: "GET /v1/page-meta?url=https://example.com : title, description, canonical, language, robots, Open Graph, headings, JSON-LD types, feeds and link counts of a public page. Free, shares the " + DAILY_LIMIT + "/day limit." }, 400);
+  let t; try { t = new URL(target); } catch (e) { return J({ error: "invalid url" }, 400); }
+  const ok = (x) => /^https?:$/.test(x.protocol) && !x.username && !x.password && !blockedHost(x.hostname) && (!x.port || ["80", "443"].includes(x.port));
+  if (!ok(t)) return J({ error: "url not allowed (public http/https hosts on default ports only)" }, 400);
+  const rl = await rateLimit(req);
+  if (!rl.ok) return J({ error: "daily free limit reached", limit_per_day: DAILY_LIMIT }, 429);
+  let r, cur = t; const chain = [];
+  for (let i = 0; i < 4; i++) {
+    try { r = await fetch(cur.href, { redirect: "manual", headers: { "user-agent": "api-router-meta/1.0 (+" + BASE + ")", accept: "text/html,*/*" }, signal: AbortSignal.timeout(8000) }); }
+    catch (e) { return J({ url: t.href, fetched: false, error: "fetch failed" }, 200); }
+    if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
+      let nx; try { nx = new URL(r.headers.get("location"), cur.href); } catch (e) { return J({ url: t.href, fetched: false, error: "bad redirect" }); }
+      chain.push(nx.href);
+      if (!ok(nx)) return J({ url: t.href, fetched: false, error: "redirect target not allowed" });
+      cur = nx; continue;
+    }
+    break;
+  }
+  if (r.status >= 300 && r.status < 400) return J({ url: t.href, fetched: false, error: "too many redirects" });
+  const ct = (r.headers.get("content-type") || "").split(";")[0];
+  const out = { url: t.href, final_url: cur.href, status: r.status, content_type: ct || null, redirects: chain, checked_at: new Date().toISOString(), remaining_today: rl.remaining };
+  if (!/html/i.test(ct)) return J({ ...out, note: "not an HTML page, no metadata extracted" });
+  const html = (await r.text()).slice(0, 300000);
+  const dec = (s) => s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, " ").trim();
+  const attr = (tag, name) => { const m = tag.match(new RegExp("\\b" + name + "\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))", "i")); return m ? dec(m[1] ?? m[2] ?? m[3] ?? "") : null; };
+  const abs = (h) => { try { const x = new URL(h, cur.href); return /^https?:$/.test(x.protocol) ? x : null; } catch (e) { return null; } };
+  const tm = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+  out.title = tm ? dec(tm[1]).slice(0, 300) : null;
+  const meta = {}; for (const m of html.matchAll(/<meta\b[^>]*>/gi)) { const k = (attr(m[0], "name") || attr(m[0], "property") || "").toLowerCase(); const c = attr(m[0], "content"); if (k && c != null && !(k in meta)) meta[k] = c.slice(0, 400); }
+  out.description = meta["description"] || null;
+  out.robots = meta["robots"] || null;
+  const hm = html.match(/<html\b[^>]*>/i); out.language = hm ? attr(hm[0], "lang") : null;
+  const links = [...html.matchAll(/<link\b[^>]*>/gi)].map((m) => ({ rel: (attr(m[0], "rel") || "").toLowerCase(), href: attr(m[0], "href"), type: attr(m[0], "type"), hreflang: attr(m[0], "hreflang") }));
+  const can = links.find((l) => l.rel === "canonical" && l.href); const cu = can && abs(can.href); out.canonical = cu ? cu.href : null;
+  out.feeds = links.filter((l) => l.rel === "alternate" && /rss|atom/i.test(l.type || "") && l.href).slice(0, 5).map((l) => { const x = abs(l.href); return x ? x.href : null; }).filter(Boolean);
+  out.hreflang = links.filter((l) => l.rel === "alternate" && l.hreflang && l.href).slice(0, 20).map((l) => ({ lang: l.hreflang, href: (abs(l.href) || {}).href || l.href }));
+  out.open_graph = {}; for (const k of Object.keys(meta)) if (k.startsWith("og:") || k.startsWith("twitter:")) { if (Object.keys(out.open_graph).length < 15) out.open_graph[k] = meta[k]; }
+  out.h1 = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].slice(0, 5).map((m) => dec(m[1].replace(/<[^>]+>/g, " ")).slice(0, 200)).filter(Boolean);
+  const types = new Set(); for (const m of html.matchAll(/<script\b[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) { try { const walk = (v) => { if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === "object") { const ty = v["@type"]; (Array.isArray(ty) ? ty : ty ? [ty] : []).forEach((x) => types.add(String(x))); Object.values(v).forEach(walk); } }; walk(JSON.parse(m[1])); } catch (e) {} }
+  out.json_ld_types = [...types].slice(0, 15);
+  let internal = 0, external = 0, nofollow = 0; const hosts = {};
+  for (const m of html.matchAll(/<a\b[^>]*>/gi)) { const h = attr(m[0], "href"); if (!h || /^(#|mailto:|tel:|javascript:)/i.test(h)) continue; const x = abs(h); if (!x) continue; if (/nofollow|sponsored|ugc/i.test(attr(m[0], "rel") || "")) nofollow++; if (x.hostname === cur.hostname) internal++; else { external++; hosts[x.hostname] = (hosts[x.hostname] || 0) + 1; } }
+  out.links = { internal, external, rel_nofollow_sponsored_ugc: nofollow, top_external_hosts: Object.entries(hosts).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([host, count]) => ({ host, count })) };
+  out.note = "Parsed from the first 300 KB of HTML with simple pattern matching. Pages rendered by JavaScript may show less.";
+  return J(out);
+}
+
 // ---------- More free checkers: email, time, units, currency ----------
 const ROLE = new Set(["admin", "administrator", "postmaster", "hostmaster", "webmaster", "abuse", "noreply", "no-reply", "info", "support", "sales", "contact", "billing", "help", "office", "hello", "team"]);
 const DISPOSABLE = new Set(["mailinator.com", "guerrillamail.com", "10minutemail.com", "tempmail.com", "yopmail.com", "trashmail.com", "sharklasers.com", "throwawaymail.com", "temp-mail.org", "getnada.com"]);
@@ -440,6 +491,7 @@ export const agentCard = () => ({
     { id: "health-route", name: "Fastest healthy provider", description: "Fastest healthy provider in a category (llm|scraping|proxy|gpu).", tags: ["health", "latency"], examples: ["GET /v1/health-route?category=llm"] },
     { id: "json-repair", name: "JSON repair and validate", description: "Fix broken JSON (comments, trailing commas, single quotes, fences, truncation) and optionally validate against a JSON Schema subset.", tags: ["json", "validation"], inputModes: ["application/json", "text/plain"], examples: ["POST /v1/json-repair {\"text\":\"{a:1,}\"}"] },
     { id: "check-quote", name: "Quote checker", description: "Check whether a quote appears in a source text or URL. Returns exact, near, partial or not_found, with missing numbers. Matches wording only, not truth.", tags: ["verification", "citation", "hallucination"], inputModes: ["application/json"], examples: ["POST /v1/check-quote {\"quote\":\"...\",\"url\":\"https://example.com\"}"] },
+    { id: "page-meta", name: "Page metadata", description: "Title, description, canonical, language, robots, Open Graph, headings, JSON-LD types, feeds and link counts of a public page. Free, 30 per IP per day.", tags: ["web", "seo", "extraction"], examples: ["GET /v1/page-meta?url=https://example.com"] },
     { id: "check-url", name: "URL checker", description: "Does a URL resolve: final status, redirect chain, content type and title. Free, 30 per IP per day.", tags: ["verification", "links"], examples: ["GET /v1/check-url?url=https://example.com"] },
     {"id":"check-email","name":"Email checker","description":"Syntax, domain and mail server (MX) check for an email address. Does not prove the mailbox exists.","tags":["verification","email"],"examples":["GET /v1/check-email?email=name@example.com"]},
     {"id":"convert-time","name":"Time zone converter","description":"Convert a date and time between IANA time zones.","tags":["time","timezone"],"examples":["GET /v1/convert-time?time=2026-11-25T14:30&from=Asia/Qatar&to=America/New_York"]},
@@ -488,6 +540,7 @@ Base URL: ${BASE}
 - GET /v1/page-to-markdown?url=...&format=md : clean markdown of a public page (30 per IP per day)
 
 - POST /v1/check-quote : body {"quote": "...", "text": "..."} or {"quote": "...", "url": "..."} returns exact|near|partial|not_found (wording match only, not truth)
+- GET /v1/page-meta?url=... : title, description, canonical, language, robots, Open Graph, headings, JSON-LD types, feeds, link counts (30 per IP per day, shared)
 - GET /v1/check-url?url=... : does a URL resolve, status, redirects, content type, title (30 per IP per day, shared)
 
 - GET /v1/check-email?email=... : syntax, domain and MX check (does not prove the mailbox exists; 30 per IP per day, shared)
@@ -614,6 +667,7 @@ export function routeExtras(req, u) {
   if (p === "/v1/page-to-markdown") return handleMarkdown(req, u);
   if (p === "/v1/check-quote") return handleCheckQuote(req);
   if (p === "/v1/check-url") return handleCheckUrl(req, u);
+  if (p === "/v1/page-meta") return handlePageMeta(req, u);
   if (p === "/v1/check-email") return handleCheckEmail(req, u);
   if (p === "/v1/convert-time") return handleConvertTime(u);
   if (p === "/v1/convert-units") return handleConvertUnits(u);
