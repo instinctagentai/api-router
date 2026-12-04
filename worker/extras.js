@@ -3,6 +3,17 @@ import partners from "../partners.json";
 export const MAX_PROBES = 36;
 export const PROBE_GROUPS = Math.max(1, Math.ceil(partners.providers.length / MAX_PROBES));
 export const REFRESH_MIN = 15 * PROBE_GROUPS;
+
+// 7-day probe record per provider from the daily KV history. Single-vantage HEAD probes, not outage or SLA data.
+export async function probeStats(env) {
+  const days = []; for (let i = 0; i < 7; i++) days.push(new Date(Date.now() - i * 86400000).toISOString().slice(0, 10));
+  const data = await Promise.all(days.map(async (d) => { const v = env && env.HEALTH ? await env.HEALTH.get("d:" + d) : null; try { return v ? JSON.parse(v) : {}; } catch (e) { return {}; } }));
+  const out = {};
+  for (const o of data) for (const [id, c] of Object.entries(o)) { const r = out[id] || (out[id] = { n: 0, up: 0, n2: 0, ok: 0, fm: {} }); r.n += c.n || 0; r.up += c.up || 0; r.n2 += c.n2 || 0; r.ok += c.ok || 0; for (const [k, v] of Object.entries(c.f || {})) r.fm[k] = (r.fm[k] || 0) + v; }
+  return out;
+}
+export const probeCell = (r) => { if (!r || !r.n) return "no data yet"; const f = Object.entries(r.fm).map(([k, v]) => `${k} x${v}`).join(", "); return `${r.n} checks, reachable ${(100 * r.up / r.n).toFixed(1)}%${r.n2 ? ", fully up " + (100 * r.ok / r.n2).toFixed(1) + "%" : ""}; failures: ${f || "none recorded"}`; };
+export const PROBE_NOTE = "7-day probe record: one HEAD request per provider about every 45 minutes from one Cloudflare location (single vantage point). Reachable = any answer below HTTP 500 that is not 429. Fully up = HTTP 200-399 only; a probe URL that answers 401 or 404 counts as reachable but not fully up. Failure counts are timeouts or HTTP codes recorded after one retry, from 2026-11-26. These are endpoint probes, not outage or SLA data, and not a test of real workloads, price or quality.";
 // Deterministic helpers: JSON repair/validate, page-to-markdown, agent card, llms.txt. No LLM, no paid services.
 export const HEALTH_RULE = "One HEAD request per provider every " + REFRESH_MIN + " minutes from a Cloudflare Worker. state=up: HTTP 200-399. state=degraded: the host answered but the probe URL returned a 4xx status (for example 401, 403, 404 or 405). That often just means the root path needs a key or does not exist, so it is a warning, not proof the API is broken. state=rate_limited: HTTP 429. state=down: HTTP 500 or higher, a timeout or no answer. is_healthy is true only for state=up. This measures whether the API host answers, not real workload success, price or quality.";
 export const BASE = "https://api-router.instinctagentai.workers.dev";
