@@ -18,7 +18,7 @@ Base URL: https://api-router.instinctagentai.workers.dev
 ## MCP
 `npx mcp-api-router` (version 0.2.4)
 
-Tools: best_route, catalog, find_fastest_healthy_provider, json_repair, page_to_markdown, check_quote, check_url, page_meta, check_email, convert_time, convert_units, convert_currency
+Tools (14): best_route, catalog, pick_provider, find_fastest_healthy_provider, json_repair, page_to_markdown, check_quote, check_url, page_meta, check_email, convert_time, convert_units, convert_currency, send_feedback
 
 Example client config:
 
