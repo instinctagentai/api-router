@@ -30,7 +30,7 @@ async function one(m, dispatch, ip, ask, onEvent) {
       const r = name === "check_quote" ? await dispatch("/v1/check-quote", { method: "POST", headers: { "content-type": "application/json", ...h }, body: JSON.stringify({ quote: a.quote, ...(a.text ? { text: a.text } : {}), ...(a.url ? { url: a.url } : {}) }) }) : name === "json_repair" ? await dispatch("/v1/json-repair", { method: "POST", headers: { "content-type": "application/json", ...h }, body: JSON.stringify({ text: a.text, ...(a.schema ? { schema: a.schema } : {}) }) }) : await dispatch(route(name, a), { headers: h });
       const bodyText = await r.text();
       if (onEvent) { try {
-        if (!r.ok) onEvent("toolerr:" + name + ":" + (r.status === 429 ? "429" : r.status >= 500 ? "5xx" : "4xx"));
+        if (!r.ok) onEvent("toolerr:" + name + ":" + (r.status === 429 ? "429" : r.status >= 500 ? "5xx" : "4xx")); if (!r.ok) onEvent("toolerrargs:" + name + ":" + (Object.keys(a).length ? "has_args" : "empty_args"));
         if (name === "pick_provider" && r.ok) { const pj = JSON.parse(bodyText); const mt = (pj && pj.matches) || []; if (!mt.length) onEvent("zero:pick_provider"); else if (/^[a-z_]{2,24}$/.test(String(mt[0].category))) onEvent("topic:" + mt[0].category); }
       } catch {} }
       return { jsonrpc: "2.0", id: m.id, result: { content: [{ type: "text", text: withSource(bodyText) }], isError: !r.ok } };
