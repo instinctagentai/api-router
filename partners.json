@@ -1975,6 +1975,46 @@
    "price_summary": "Hobby plan is $0 per month and includes 100K events with 6 months of data retention; Pro starts at 1 million events. Other Hobby limits (such as number of websites) were not read here, not verified",
    "price_source": "https://umami.is/pricing",
    "price_checked": "2026-11-30"
+  },
+  {
+   "id": "channel3",
+   "name": "Channel3 (product search API for shopping agents)",
+   "category": "product_data",
+   "probe_url": "https://www.trychannel3.com",
+   "signup_url": "https://www.trychannel3.com",
+   "referral_url": "https://www.trychannel3.com",
+   "user_bonus_description": "None listed",
+   "bonus_verified": false,
+   "pricing_note": "Free monthly credits, then per-credit usage pricing",
+   "halal_screen": "ok",
+   "price_summary": "1,000 free credits every month; extra credits billed as used at $0.007 each. /search, /browse, /image-search, /similar and /lookup cost 1 credit per call; /brands, /websites, /products and /categories are free",
+   "price_source": "https://channel3.mintlify.dev/docs/pricing",
+   "price_checked": "2026-12-06",
+   "watch": {
+    "monitored_since": "2026-12-06",
+    "method": "price and limit text of price_source compared between reads",
+    "last_change": null
+   }
+  },
+  {
+   "id": "serpapi",
+   "name": "SerpApi (search results API)",
+   "category": "search",
+   "probe_url": "https://serpapi.com",
+   "signup_url": "https://serpapi.com",
+   "referral_url": "https://serpapi.com",
+   "user_bonus_description": "None listed",
+   "bonus_verified": false,
+   "pricing_note": "Free plan, then monthly plans",
+   "halal_screen": "ok",
+   "price_summary": "Free plan: 250 searches per month, 50 throughput per hour. Paid plans start at $25 per month for 1,000 searches",
+   "price_source": "https://serpapi.com/pricing",
+   "price_checked": "2026-12-06",
+   "watch": {
+    "monitored_since": "2026-12-06",
+    "method": "price and limit text of price_source compared between reads",
+    "last_change": null
+   }
   }
  ]
 }
