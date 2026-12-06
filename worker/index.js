@@ -75,8 +75,9 @@ const worker = {
     if (u.pathname === "/compare" || u.pathname.replace(/\/+$/, "") === "/uptime" || u.pathname === "/uptime.md" || u.pathname === "/uptime.json" || u.pathname.startsWith("/compare/") || u.pathname === "/sitemap.xml" || u.pathname === "/robots.txt") { const pg = await handlePages(u, env, getHealth, req); if (pg) return pg; }
     if (u.pathname === "/mcp") return handleMcp(req, (p, init) => worker.fetch(new Request(BASE + p, init), env), evt);
     if (u.pathname === "/mcp/ask") return handleMcp(req, (p, init) => worker.fetch(new Request(BASE + p, init), env), evt, true);
-    const extra = routeExtras(req, u);
-    if (extra) {
+    const extraP = routeExtras(req, u);
+    if (extraP) {
+      const extra = await extraP;
       if (ctx) {
         const eua = req.headers.get("user-agent") || "", ecip = req.headers.get("cf-connecting-ip") || "";
         if (!eua.startsWith("api-router-internal")) {
