@@ -1,6 +1,6 @@
 import partners from "../partners.json";
 import { LOGO_PNG_B64 } from "./logo.js";
-import { routeExtras, BASE, HEALTH_RULE, MAX_PROBES, PROBE_GROUPS } from "./extras.js";
+import { routeExtras, BASE, HEALTH_RULE, MAX_PROBES, PROBE_GROUPS, pickNeedTopics } from "./extras.js";
 import { handleMcp } from "./mcp.js";
 import { Counter } from "./counter.js";
 import { handlePages } from "./pages.js";
@@ -62,7 +62,7 @@ const worker = {
       const caller = (calls, mcp) => who === "outside" && cip ? [{ kind: "caller", cls, ip: cip, ua: ua.slice(0, 200), calls, mcp }] : [];
       record(env, ctx, [{ kind: "path:" + who, key: u.pathname }, { kind: "client:" + who, key: cls }, ...caller(1, 0)]);
       const srcTag = (u.searchParams.get("src") || "").toLowerCase(); if (who === "outside" && ["devto", "github", "so", "forum", "directory", "skill", "social", "email", "other"].includes(srcTag)) record(env, ctx, [{ kind: "src", key: srcTag + "|" + cls }]);
-      evt = (key) => key.startsWith("feedback:") ? record(env, ctx, [{ kind: who === "outside" ? "feedback" : "feedback_internal", key: key.slice(9) }]) : record(env, ctx, [{ kind: "mcp:" + who, key }, ...(key.startsWith("tool:") ? caller(0, 1) : []), ...(key.startsWith("tool:") ? [{ kind: "toolcalls:" + who + ":client", key: cls }] : [])]);
+      evt = (key) => key.startsWith("feedback:") ? record(env, ctx, [{ kind: who === "outside" ? "feedback" : "feedback_internal", key: key.slice(9) }]) : key === "rl429_caller" ? record(env, ctx, who === "outside" && cip ? [{ kind: "rl_caller", cls, ip: cip, ua: ua.slice(0, 200) }] : []) : key.startsWith("topic_need:") ? record(env, ctx, [{ kind: "topicneed:" + who, key: key.slice(11) }]) : record(env, ctx, [{ kind: "mcp:" + who, key }, ...(key.startsWith("tool:") ? caller(0, 1) : []), ...(key.startsWith("tool:") ? [{ kind: "toolcalls:" + who + ":client", key: cls }] : [])]);
     }
     if (u.pathname === "/googlefd55b4b57b8cc5c4.html") return new Response("google-site-verification: googlefd55b4b57b8cc5c4.html", { headers: { "content-type": "text/html; charset=utf-8" } });
     if (u.pathname === "/.well-known/ard.json") return new Response("{\n  \"specVersion\": \"0.91\",\n  \"host\": {\n    \"displayName\": \"Instinct Agent AI / API Router\",\n    \"identifier\": \"api-router.instinctagentai.workers.dev\",\n    \"documentationUrl\": \"https://api-router.instinctagentai.workers.dev/llms.txt\"\n  },\n  \"entries\": [\n    {\n      \"identifier\": \"urn:air:api-router.instinctagentai.workers.dev:server:api-router\",\n      \"displayName\": \"API Router MCP server\",\n      \"type\": \"application/mcp-server-card+json\",\n      \"url\": \"https://api-router.instinctagentai.workers.dev/.well-known/mcp.json\",\n      \"description\": \"Free, dated free-tier facts for API providers plus small free JSON, URL and unit tools. No LLM in the request path.\",\n      \"tags\": [\n        \"mcp\",\n        \"api-directory\",\n        \"free-tier\",\n        \"utilities\"\n      ],\n      \"version\": \"0.2.10\",\n      \"metadata\": {\n        \"endpoint\": \"https://api-router.instinctagentai.workers.dev/mcp\",\n        \"transport\": \"streamable-http\",\n        \"docs\": \"https://api-router.instinctagentai.workers.dev/llms.txt\"\n      }\n    },\n    {\n      \"identifier\": \"urn:air:api-router.instinctagentai.workers.dev:agent:api-router\",\n      \"displayName\": \"API Router (A2A)\",\n      \"type\": \"application/a2a-agent-card+json\",\n      \"url\": \"https://api-router.instinctagentai.workers.dev/.well-known/agent-card.json\",\n      \"description\": \"Free, source-linked free-tier facts for API providers plus small free utilities.\",\n      \"tags\": [\n        \"a2a\",\n        \"api-directory\",\n        \"free-tier\"\n      ],\n      \"version\": \"0.2.10\"\n    }\n  ]\n}", { headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" } });
@@ -75,7 +75,17 @@ const worker = {
     if (u.pathname === "/compare" || u.pathname.replace(/\/+$/, "") === "/uptime" || u.pathname === "/uptime.md" || u.pathname === "/uptime.json" || u.pathname.startsWith("/compare/") || u.pathname === "/sitemap.xml" || u.pathname === "/robots.txt") { const pg = await handlePages(u, env, getHealth, req); if (pg) return pg; }
     if (u.pathname === "/mcp") return handleMcp(req, (p, init) => worker.fetch(new Request(BASE + p, init), env), evt);
     if (u.pathname === "/mcp/ask") return handleMcp(req, (p, init) => worker.fetch(new Request(BASE + p, init), env), evt, true);
-    const extra = routeExtras(req, u); if (extra) return extra;
+    const extra = routeExtras(req, u);
+    if (extra) {
+      if (ctx) {
+        const eua = req.headers.get("user-agent") || "", ecip = req.headers.get("cf-connecting-ip") || "";
+        if (!eua.startsWith("api-router-internal")) {
+          if (extra.status === 429 && ecip) record(env, ctx, [{ kind: "rl_caller", cls: family(eua), ip: ecip, ua: eua.slice(0, 200) }]);
+          if (u.pathname === "/v1/pick") for (const c of pickNeedTopics(u.searchParams.get("need"))) record(env, ctx, [{ kind: "topicneed:outside", key: c }]);
+        }
+      }
+      return extra;
+    }
     if (u.pathname === "/24539698238d5a3ede67a0b10a429196.txt") return new Response("24539698238d5a3ede67a0b10a429196", { headers: { "content-type": "text/plain" } });
     if (u.pathname === "/logo.png" || u.pathname === "/favicon.ico") return new Response(Uint8Array.from(atob(LOGO_PNG_B64), (c) => c.charCodeAt(0)), { headers: { "content-type": "image/png", "cache-control": "public, max-age=86400" } });
     if (u.pathname === "/" || u.pathname === "/v1/status") return J({ name: "api-router", endpoints: ["/v1/best-route", "/v1/catalog", "/v1/health-route", "/v1/json-repair", "/v1/page-to-markdown", "/v1/check-quote", "/v1/check-url", "/v1/check-email", "/v1/convert-time", "/v1/convert-units", "/v1/convert-currency", "/mcp", "/llms.txt", "/.well-known/agent-card.json"], x402_mode: "standby" });
