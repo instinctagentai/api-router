@@ -18,11 +18,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 6,
+        "latency_ms": 7,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.507Z"
+        "last_checked_utc": "2026-12-06T03:45:02.398Z"
       }
     },
     {
@@ -42,11 +42,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 188,
+        "latency_ms": 125,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.587Z"
+        "last_checked_utc": "2026-12-06T04:00:02.838Z"
       }
     },
     {
@@ -67,11 +67,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 103,
+        "latency_ms": 328,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.770Z"
+        "last_checked_utc": "2026-12-06T04:15:02.700Z"
       }
     },
     {
@@ -92,11 +92,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 205,
+        "latency_ms": 445,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.706Z"
+        "last_checked_utc": "2026-12-06T03:45:02.836Z"
       }
     },
     {
@@ -117,11 +117,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 88,
+        "latency_ms": 173,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.487Z"
+        "last_checked_utc": "2026-12-06T04:00:02.886Z"
       }
     },
     {
@@ -141,11 +141,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 124,
+        "latency_ms": 345,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.791Z"
+        "last_checked_utc": "2026-12-06T04:15:02.717Z"
       }
     },
     {
@@ -166,11 +166,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 679,
+        "latency_ms": 502,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.180Z"
+        "last_checked_utc": "2026-12-06T03:45:02.893Z"
       }
     },
     {
@@ -191,11 +191,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 180,
+        "latency_ms": 370,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.579Z"
+        "last_checked_utc": "2026-12-06T04:00:03.083Z"
       }
     },
     {
@@ -215,11 +215,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 36,
+        "latency_ms": 29,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.703Z"
+        "last_checked_utc": "2026-12-06T04:15:02.401Z"
       }
     },
     {
@@ -239,11 +239,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 5,
+        "latency_ms": 4,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.506Z"
+        "last_checked_utc": "2026-12-06T03:45:02.395Z"
       }
     },
     {
@@ -263,11 +263,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 97,
+        "latency_ms": 157,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.496Z"
+        "last_checked_utc": "2026-12-06T04:00:02.870Z"
       }
     },
     {
@@ -287,11 +287,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 60,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.796Z"
+        "last_checked_utc": "2026-12-06T04:15:02.432Z"
       }
     },
     {
@@ -311,11 +311,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 276,
+        "latency_ms": 89,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.777Z"
+        "last_checked_utc": "2026-12-06T03:45:02.480Z"
       }
     },
     {
@@ -335,11 +335,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 96,
+        "latency_ms": 124,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.495Z"
+        "last_checked_utc": "2026-12-06T04:00:02.837Z"
       }
     },
     {
@@ -359,11 +359,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 30,
+        "latency_ms": 86,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.697Z"
+        "last_checked_utc": "2026-12-06T04:15:02.458Z"
       }
     },
     {
@@ -383,11 +383,11 @@
       "health": {
         "state": "degraded",
         "status_code": 405,
-        "latency_ms": 238,
+        "latency_ms": 150,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.739Z"
+        "last_checked_utc": "2026-12-06T03:45:02.541Z"
       }
     },
     {
@@ -407,11 +407,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 559,
+        "latency_ms": 409,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.958Z"
+        "last_checked_utc": "2026-12-06T04:00:03.122Z"
       }
     },
     {
@@ -431,11 +431,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 79,
+        "latency_ms": 445,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.746Z"
+        "last_checked_utc": "2026-12-06T04:15:02.817Z"
       }
     },
     {
@@ -455,11 +455,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 258,
+        "latency_ms": 152,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.759Z"
+        "last_checked_utc": "2026-12-06T03:45:02.543Z"
       }
     },
     {
@@ -479,11 +479,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 107,
+        "latency_ms": 999,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.506Z"
+        "last_checked_utc": "2026-12-06T04:00:03.712Z"
       }
     },
     {
@@ -503,11 +503,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 22,
+        "latency_ms": 21,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.689Z"
+        "last_checked_utc": "2026-12-06T04:15:02.393Z"
       }
     },
     {
@@ -527,11 +527,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 224,
+        "latency_ms": 57,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.725Z"
+        "last_checked_utc": "2026-12-06T03:45:02.448Z"
       }
     },
     {
@@ -551,11 +551,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 49,
+        "latency_ms": 173,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.448Z"
+        "last_checked_utc": "2026-12-06T04:00:02.886Z"
       }
     },
     {
@@ -575,11 +575,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 6,
+        "latency_ms": 5,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.673Z"
+        "last_checked_utc": "2026-12-06T04:15:02.377Z"
       }
     },
     {
@@ -599,11 +599,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 102,
+        "latency_ms": 127,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.603Z"
+        "last_checked_utc": "2026-12-06T03:45:02.518Z"
       }
     },
     {
@@ -623,11 +623,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 107,
+        "latency_ms": 132,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.506Z"
+        "last_checked_utc": "2026-12-06T04:00:02.845Z"
       }
     },
     {
@@ -647,11 +647,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 78,
+        "latency_ms": 141,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.745Z"
+        "last_checked_utc": "2026-12-06T04:15:02.513Z"
       }
     },
     {
@@ -672,11 +672,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 152,
+        "latency_ms": 149,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.653Z"
+        "last_checked_utc": "2026-12-06T03:45:02.540Z"
       }
     },
     {
@@ -696,11 +696,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 641,
+        "latency_ms": 214,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:03.040Z"
+        "last_checked_utc": "2026-12-06T04:00:02.927Z"
       }
     },
     {
@@ -720,11 +720,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 186,
+        "latency_ms": 294,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.853Z"
+        "last_checked_utc": "2026-12-06T04:15:02.666Z"
       }
     },
     {
@@ -744,11 +744,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 274,
+        "latency_ms": 231,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.775Z"
+        "last_checked_utc": "2026-12-06T03:45:02.622Z"
       }
     },
     {
@@ -768,11 +768,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 67,
+        "latency_ms": 741,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.466Z"
+        "last_checked_utc": "2026-12-06T04:00:03.454Z"
       }
     },
     {
@@ -792,11 +792,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 284,
+        "latency_ms": 431,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.951Z"
+        "last_checked_utc": "2026-12-06T04:15:02.803Z"
       }
     },
     {
@@ -816,11 +816,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 103,
+        "latency_ms": 50,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.604Z"
+        "last_checked_utc": "2026-12-06T03:45:02.441Z"
       }
     },
     {
@@ -840,11 +840,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 80,
+        "latency_ms": 255,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.479Z"
+        "last_checked_utc": "2026-12-06T04:00:02.968Z"
       }
     },
     {
@@ -864,11 +864,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 126,
+        "latency_ms": 188,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.793Z"
+        "last_checked_utc": "2026-12-06T04:15:02.560Z"
       }
     },
     {
@@ -888,11 +888,11 @@
       "health": {
         "state": "degraded",
         "status_code": 405,
-        "latency_ms": 203,
+        "latency_ms": 478,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.704Z"
+        "last_checked_utc": "2026-12-06T03:45:02.869Z"
       }
     },
     {
@@ -912,11 +912,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 342,
+        "latency_ms": 848,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.741Z"
+        "last_checked_utc": "2026-12-06T04:00:03.561Z"
       }
     },
     {
@@ -936,11 +936,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 420,
+        "latency_ms": 175,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:03.087Z"
+        "last_checked_utc": "2026-12-06T04:15:02.547Z"
       }
     },
     {
@@ -960,11 +960,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 267,
+        "latency_ms": 63,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.768Z"
+        "last_checked_utc": "2026-12-06T03:45:02.454Z"
       }
     },
     {
@@ -984,11 +984,11 @@
       "health": {
         "state": "up",
         "status_code": 302,
-        "latency_ms": 294,
+        "latency_ms": 488,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.693Z"
+        "last_checked_utc": "2026-12-06T04:00:03.201Z"
       }
     },
     {
@@ -1008,11 +1008,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 99,
+        "latency_ms": 520,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.766Z"
+        "last_checked_utc": "2026-12-06T04:15:02.892Z"
       }
     },
     {
@@ -1032,11 +1032,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 487,
+        "latency_ms": 340,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.988Z"
+        "last_checked_utc": "2026-12-06T03:45:02.731Z"
       }
     },
     {
@@ -1056,11 +1056,11 @@
       "health": {
         "state": "up",
         "status_code": 302,
-        "latency_ms": 149,
+        "latency_ms": 248,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.548Z"
+        "last_checked_utc": "2026-12-06T04:00:02.961Z"
       }
     },
     {
@@ -1080,11 +1080,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 415,
+        "latency_ms": 77,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:03.082Z"
+        "last_checked_utc": "2026-12-06T04:15:02.449Z"
       }
     },
     {
@@ -1104,11 +1104,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 787,
+        "latency_ms": 723,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.288Z"
+        "last_checked_utc": "2026-12-06T03:45:03.114Z"
       }
     },
     {
@@ -1128,11 +1128,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 57,
+        "latency_ms": 67,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.456Z"
+        "last_checked_utc": "2026-12-06T04:00:02.780Z"
       }
     },
     {
@@ -1152,11 +1152,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 67,
+        "latency_ms": 186,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.734Z"
+        "last_checked_utc": "2026-12-06T04:15:02.558Z"
       }
     },
     {
@@ -1176,11 +1176,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 21,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.630Z"
+        "last_checked_utc": "2026-12-06T03:45:02.412Z"
       }
     },
     {
@@ -1200,11 +1200,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 126,
+        "latency_ms": 197,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.525Z"
+        "last_checked_utc": "2026-12-06T04:00:02.910Z"
       }
     },
     {
@@ -1224,11 +1224,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 300,
+        "latency_ms": 224,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.967Z"
+        "last_checked_utc": "2026-12-06T04:15:02.596Z"
       }
     },
     {
@@ -1249,11 +1249,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 43,
+        "latency_ms": 39,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.544Z"
+        "last_checked_utc": "2026-12-06T03:45:02.430Z"
       }
     },
     {
@@ -1273,11 +1273,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 66,
+        "latency_ms": 253,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.465Z"
+        "last_checked_utc": "2026-12-06T04:00:02.966Z"
       }
     },
     {
@@ -1297,11 +1297,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 170,
+        "latency_ms": 108,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.837Z"
+        "last_checked_utc": "2026-12-06T04:15:02.480Z"
       }
     },
     {
@@ -1321,11 +1321,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 105,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.630Z"
+        "last_checked_utc": "2026-12-06T03:45:02.496Z"
       }
     },
     {
@@ -1345,11 +1345,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 21,
+        "latency_ms": 22,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.420Z"
+        "last_checked_utc": "2026-12-06T04:00:02.735Z"
       }
     },
     {
@@ -1370,11 +1370,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 396,
+        "latency_ms": 544,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:03.063Z"
+        "last_checked_utc": "2026-12-06T04:15:02.916Z"
       }
     },
     {
@@ -1395,11 +1395,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 542,
+        "latency_ms": 604,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.043Z"
+        "last_checked_utc": "2026-12-06T03:45:02.995Z"
       }
     },
     {
@@ -1420,11 +1420,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 741,
+        "latency_ms": 972,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:03.140Z"
+        "last_checked_utc": "2026-12-06T04:00:03.685Z"
       }
     },
     {
@@ -1445,11 +1445,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 376,
+        "latency_ms": 681,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:03.043Z"
+        "last_checked_utc": "2026-12-06T04:15:03.053Z"
       }
     },
     {
@@ -1470,11 +1470,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 538,
+        "latency_ms": 404,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.039Z"
+        "last_checked_utc": "2026-12-06T03:45:02.795Z"
       }
     },
     {
@@ -1494,13 +1494,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 91,
+        "latency_ms": 223,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:11.990Z",
-        "first_failure": 0,
-        "retried": true
+        "last_checked_utc": "2026-12-06T04:00:02.936Z"
       }
     },
     {
@@ -1520,11 +1518,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 123,
+        "latency_ms": 65,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.790Z"
+        "last_checked_utc": "2026-12-06T04:15:02.437Z"
       }
     },
     {
@@ -1544,11 +1542,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 26,
+        "latency_ms": 31,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.527Z"
+        "last_checked_utc": "2026-12-06T03:45:02.422Z"
       }
     },
     {
@@ -1569,11 +1567,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 92,
+        "latency_ms": 324,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.491Z"
+        "last_checked_utc": "2026-12-06T04:00:03.037Z"
       }
     },
     {
@@ -1594,11 +1592,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 317,
+        "latency_ms": 550,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.984Z"
+        "last_checked_utc": "2026-12-06T04:15:02.922Z"
       }
     },
     {
@@ -1619,11 +1617,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 560,
+        "latency_ms": 552,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.061Z"
+        "last_checked_utc": "2026-12-06T03:45:02.943Z"
       }
     },
     {
@@ -1644,11 +1642,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 776,
+        "latency_ms": 1001,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:03.175Z"
+        "last_checked_utc": "2026-12-06T04:00:03.714Z"
       }
     },
     {
@@ -1669,11 +1667,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 284,
+        "latency_ms": 590,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.951Z"
+        "last_checked_utc": "2026-12-06T04:15:02.962Z"
       }
     },
     {
@@ -1694,11 +1692,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 573,
+        "latency_ms": 421,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.074Z"
+        "last_checked_utc": "2026-12-06T03:45:02.812Z"
       }
     },
     {
@@ -1718,11 +1716,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 969,
+        "latency_ms": 900,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:03.368Z"
+        "last_checked_utc": "2026-12-06T04:00:03.613Z"
       }
     },
     {
@@ -1742,11 +1740,11 @@
       "health": {
         "state": "up",
         "status_code": 202,
-        "latency_ms": 96,
+        "latency_ms": 107,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.763Z"
+        "last_checked_utc": "2026-12-06T04:15:02.479Z"
       }
     },
     {
@@ -1766,11 +1764,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 336,
+        "latency_ms": 145,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.837Z"
+        "last_checked_utc": "2026-12-06T03:45:02.536Z"
       }
     },
     {
@@ -1790,11 +1788,11 @@
       "health": {
         "state": "degraded",
         "status_code": 403,
-        "latency_ms": 86,
+        "latency_ms": 139,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.485Z"
+        "last_checked_utc": "2026-12-06T04:00:02.852Z"
       }
     },
     {
@@ -1814,11 +1812,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 253,
+        "latency_ms": 309,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.920Z"
+        "last_checked_utc": "2026-12-06T04:15:02.681Z"
       }
     },
     {
@@ -1838,11 +1836,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 431,
+        "latency_ms": 145,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.932Z"
+        "last_checked_utc": "2026-12-06T03:45:02.536Z"
       }
     },
     {
@@ -1862,11 +1860,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 174,
+        "latency_ms": 240,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.573Z"
+        "last_checked_utc": "2026-12-06T04:00:02.953Z"
       }
     },
     {
@@ -1886,11 +1884,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 365,
+        "latency_ms": 387,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:03.032Z"
+        "last_checked_utc": "2026-12-06T04:15:02.759Z"
       }
     },
     {
@@ -1910,11 +1908,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 644,
+        "latency_ms": 352,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.145Z"
+        "last_checked_utc": "2026-12-06T03:45:02.743Z"
       }
     },
     {
@@ -1934,11 +1932,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 168,
+        "latency_ms": 207,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.567Z"
+        "last_checked_utc": "2026-12-06T04:00:02.920Z"
       }
     },
     {
@@ -1958,11 +1956,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 89,
+        "latency_ms": 108,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.756Z"
+        "last_checked_utc": "2026-12-06T04:15:02.480Z"
       }
     },
     {
@@ -1982,11 +1980,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 500,
+        "latency_ms": 130,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.001Z"
+        "last_checked_utc": "2026-12-06T03:45:02.521Z"
       }
     },
     {
@@ -2006,11 +2004,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 122,
+        "latency_ms": 265,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.521Z"
+        "last_checked_utc": "2026-12-06T04:00:02.978Z"
       }
     },
     {
@@ -2030,11 +2028,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 151,
+        "latency_ms": 160,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.818Z"
+        "last_checked_utc": "2026-12-06T04:15:02.532Z"
       }
     },
     {
@@ -2054,11 +2052,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 797,
+        "latency_ms": 188,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.298Z"
+        "last_checked_utc": "2026-12-06T03:45:02.579Z"
       }
     },
     {
@@ -2078,11 +2076,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 106,
+        "latency_ms": 188,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.505Z"
+        "last_checked_utc": "2026-12-06T04:00:02.901Z"
       }
     },
     {
@@ -2102,11 +2100,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 318,
+        "latency_ms": 329,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.985Z"
+        "last_checked_utc": "2026-12-06T04:15:02.701Z"
       }
     },
     {
@@ -2126,11 +2124,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 380,
+        "latency_ms": 156,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.881Z"
+        "last_checked_utc": "2026-12-06T03:45:02.547Z"
       }
     },
     {
@@ -2150,11 +2148,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 199,
+        "latency_ms": 1016,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.598Z"
+        "last_checked_utc": "2026-12-06T04:00:03.729Z"
       }
     },
     {
@@ -2174,11 +2172,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 103,
+        "latency_ms": 111,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.770Z"
+        "last_checked_utc": "2026-12-06T04:15:02.483Z"
       }
     },
     {
@@ -2198,11 +2196,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 465,
+        "latency_ms": 197,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:02.966Z"
+        "last_checked_utc": "2026-12-06T03:45:02.588Z"
       }
     },
     {
@@ -2222,11 +2220,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 734,
+        "latency_ms": 638,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:03.133Z"
+        "last_checked_utc": "2026-12-06T04:00:03.351Z"
       }
     },
     {
@@ -2246,11 +2244,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 225,
+        "latency_ms": 448,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.892Z"
+        "last_checked_utc": "2026-12-06T04:15:02.820Z"
       }
     },
     {
@@ -2270,11 +2268,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 511,
+        "latency_ms": 192,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T03:45:03.012Z"
+        "last_checked_utc": "2026-12-06T03:45:02.583Z"
       }
     },
     {
@@ -2294,11 +2292,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 474,
+        "latency_ms": 962,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:00:02.873Z"
+        "last_checked_utc": "2026-12-06T04:00:03.675Z"
       }
     },
     {
@@ -2318,11 +2316,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 215,
+        "latency_ms": 239,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-05T04:15:02.882Z"
+        "last_checked_utc": "2026-12-06T04:15:02.611Z"
       }
     }
   ]
