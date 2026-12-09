@@ -34,6 +34,8 @@ const BEST = [
   { slug: "free-object-storage", cat: "storage", title: "Object storage compared (2026): free allowances", q: "Which object storage has a free tier?", intro: "storage services we check" },
   { slug: "free-search-api", cat: "search", title: "Search APIs for AI agents compared (2026): free plans", q: "Which search API for AI agents has a free plan?", intro: "search APIs we check" },
   { slug: "free-product-data-api", cats: ["product_data", "search"], title: "Free product data and search APIs for shopping agents compared (2026)", q: "Which API gives a shopping agent free product data?", intro: "product data and search APIs we check" },
+  { slug: "free-serp-api", ids: ["serpapi", "serpstack", "scrapestack"], title: "Free SERP APIs compared (2026): Google search results data", q: "Which SERP API has a free plan?", intro: "SERP APIs we check" },
+  { slug: "free-geolocation-api", cats: ["maps", "geocoding", "geoip"], title: "Free geolocation and maps APIs compared (2026)", q: "Which geolocation API has a free plan?", intro: "geolocation and maps APIs we check" },
   { slug: "free-vector-database", cat: "vector_db", title: "Vector databases compared (2026): free plans", q: "Which vector database has a free plan?", intro: "vector databases we check" },
   { slug: "free-email-api", cat: "email", title: "Email APIs compared (2026): free plans", q: "Which transactional email API has a free plan?", intro: "email APIs we check" },
   { slug: "free-ocr-api", cat: "ocr", title: "OCR APIs compared (2026): free plans", q: "Which OCR API has a free plan?", intro: "OCR APIs we check" },
@@ -56,7 +58,7 @@ const promptsMd = () => "## Copy-paste prompts for your AI coding tool\n\n" + PR
 const promptsHtml = () => "<h2>Copy-paste prompts for your AI coding tool</h2>" + PROMPTS.map(([t, p]) => `<h3>${esc(t)}</h3><pre style="white-space:pre-wrap;background:#f5f5f5;padding:.75rem;border-radius:6px">${esc(p)}</pre>`).join("") + "<p><small>These prompts only point your tool at our public pages. Nothing here is a guarantee of what a provider will charge.</small></p>";
 export const bestPaths = () => BEST.map((b) => "/best/" + b.slug);
 async function bestPage(b, p, wantMd, env, getHealth) {
-  const list = withPrice().filter((x) => b.cats ? b.cats.includes(x.category) : x.category === b.cat);
+  const list = withPrice().filter((x) => b.ids ? b.ids.includes(x.id) : b.cats ? b.cats.includes(x.category) : x.category === b.cat);
   const hs = await Promise.all(list.map((x) => getHealth(env, x.id)));
   const rows = list.map((x, i) => ({ x, h: hs[i] }));
   const free = rows.filter((r) => FREE_IDS.has(r.x.id)), other = rows.filter((r) => !FREE_IDS.has(r.x.id));
