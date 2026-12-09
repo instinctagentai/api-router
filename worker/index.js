@@ -17,7 +17,9 @@ const J = (o, s = 200) => new Response(JSON.stringify(o, null, 2), { status: s, 
 const CATS = ["llm", "scraping", "proxy", "gpu", "pdf", "monitoring"];
 const TASK = { inference: "llm", scraping: "scraping", gpu: "gpu", proxy: "proxy", storage: "gpu", pdf: "pdf", monitoring: "monitoring" };
 const isRefP = (p) => !!(p.referral_url && p.referral_url !== p.signup_url);
-const shape = (p, h) => ({ id: p.id, name: p.name, category: p.category, signup_url: isRefP(p) ? p.referral_url : p.signup_url, signup_url_is_referral: isRefP(p), official_url: p.signup_url, referral_url: p.referral_url, referral_note: isRefP(p) ? "signup_url is a referral link of the site operator; it does not change the order of results" : undefined, free_tier_and_limits: p.price_summary || "not verified", limits_source: p.price_source || null, last_checked: p.price_checked || null, user_bonus_description: p.user_bonus_description, bonus_verified: p.bonus_verified, pricing_note: p.pricing_note, health: h || null });
+const daysOld = (d) => Math.max(0, Math.floor((Date.now() - Date.parse(d + "T00:00:00Z")) / 864e5));
+const withDate = (p) => p.price_summary ? `As of ${p.price_checked} (${daysOld(p.price_checked)} days old${daysOld(p.price_checked) > 14 ? ", may be stale" : ""}): ${p.price_summary}` : "not verified";
+const shape = (p, h) => ({ id: p.id, name: p.name, category: p.category, signup_url: isRefP(p) ? p.referral_url : p.signup_url, signup_url_is_referral: isRefP(p), official_url: p.signup_url, referral_url: p.referral_url, referral_note: isRefP(p) ? "signup_url is a referral link of the site operator; it does not change the order of results" : undefined, free_tier_and_limits: withDate(p), limits_source: p.price_source || null, last_checked: p.price_checked || null, user_bonus_description: p.user_bonus_description, bonus_verified: p.bonus_verified, pricing_note: p.pricing_note, health: h || null });
 let HC = { t: 0, v: null };
 async function getHealth(env, id) {
   if (!env.HEALTH) return null;
