@@ -2,7 +2,7 @@
 
 [![mcp-api-router MCP server](https://glama.ai/mcp/servers/instinctagentai/api-router/badges/score.svg)](https://glama.ai/mcp/servers/instinctagentai/api-router)
 
-Free JSON API and MCP server that compares AI and developer API providers (LLM inference, scraping, proxies, GPU) by free tier, health and latency, plus two free utilities for agents. Some signup links are referral links. No LLM runs in the request path.
+Free JSON API and MCP server that compares AI and developer API providers (LLM inference, scraping, proxies, GPU) by free tier, health and latency, plus free utility tools for agents (JSON repair, page-to-markdown, URL, email and quote checks, time, unit and currency converters). Some signup links are referral links. No LLM runs in the request path.
 
 Base URL: https://api-router.instinctagentai.workers.dev
 
@@ -16,7 +16,7 @@ Base URL: https://api-router.instinctagentai.workers.dev
 - /llms.txt : discovery file for AI tools
 
 ## MCP
-`npx mcp-api-router` (version 0.2.4)
+`npx mcp-api-router`
 
 Tools (14): best_route, catalog, pick_provider, find_fastest_healthy_provider, json_repair, page_to_markdown, check_quote, check_url, page_meta, check_email, convert_time, convert_units, convert_currency, send_feedback
 
@@ -43,6 +43,22 @@ One-line description for a tool list: "api-router: free, no-key tools for agents
 ## Remote MCP endpoint
 
 Streamable HTTP, no auth: https://api-router.instinctagentai.workers.dev/mcp
+
+### Quick check with curl
+
+Standard MCP clients should use the configs above. For a quick manual check of this endpoint with curl:
+
+```bash
+# List the tools and their input schemas (names, required arguments)
+curl -X POST https://api-router.instinctagentai.workers.dev/mcp \
+  -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+
+# One real call: convert 10 km to miles (returns about 6.214 miles)
+curl -X POST https://api-router.instinctagentai.workers.dev/mcp \
+  -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"convert_units","arguments":{"value":10,"from":"km","to":"mi"}}}'
+```
 
 ## Live comparison pages and examples
 
