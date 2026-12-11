@@ -615,7 +615,41 @@ export const openApi = () => ({ openapi: "3.0.3", info: { title: "api-router", v
   "/v1/changes": { get: { summary: "Newest and re-verified catalog rows; optional since=YYYY-MM-DD keeps rows checked on or after that date", parameters: [{ name: "since", in: "query", schema: { type: "string" } }], responses: { 200: { description: "JSON list" } } } },
   "/feed.xml": { get: { summary: "Atom feed of the same changes", responses: { 200: { description: "Atom" } } } },
   "/v1/json-repair": { post: { summary: "Repair broken JSON", responses: { 200: { description: "Repaired JSON" } } } },
-  "/v1/convert-units": { get: { summary: "Convert units", responses: { 200: { description: "Result" } } } } } });
+  "/v1/convert-units": { get: { summary: "Convert units", responses: { 200: { description: "Result" } } } },
+  "/v1/page-to-markdown": {
+    get: {
+      summary: "Fetch a public web page and return it as clean markdown",
+      description: "Free, 30 requests per IP per day, shared with check_url, check_email, page_meta and convert_currency; resets 00:00 UTC. The page must be HTML or plain text, up to 1.5 MB; one redirect is followed. The x-ratelimit-limit and x-ratelimit-remaining headers are sent on every response after the rate-limit check (all responses except 400 validation errors).",
+      parameters: [
+        { name: "url", in: "query", required: true, schema: { type: "string" }, description: "Public http(s) URL on a default port. No credentials, no private or local hosts." },
+        { name: "format", in: "query", required: false, schema: { type: "string", enum: ["md", "text"] }, description: "md or text returns the markdown as text/markdown instead of a JSON object. Accepted as a query parameter on both GET and POST." }
+      ],
+      responses: {
+        200: { description: "Converted page.", content: { "application/json": { schema: { type: "object", properties: { url: { type: "string", description: "Final URL after any redirect" }, title: { type: "string" }, markdown: { type: "string" }, chars: { type: "integer", description: "Length of markdown" }, remaining_today: { type: "integer", description: "Requests left today under the shared daily limit" } }, required: ["url", "title", "markdown", "chars", "remaining_today"] } }, "text/markdown": { schema: { type: "string" }, description: "Returned instead of JSON when format=md or format=text; no remaining_today field in this form (see x-ratelimit-remaining header)." } } },
+        400: { description: "Missing, invalid or disallowed url; plain {error} or {usage} object, no rate-limit headers." },
+        413: { description: "Page over 1.5 MB. Body: {error, error_kind: \"too_large\", next_step}." },
+        415: { description: "Content type is not HTML or plain text. Body: {error, error_kind: \"non_html\", next_step}." },
+        429: { description: "Daily free limit reached. Body: {error, limit_per_day, resets}." },
+        502: { description: "Fetch failed (error_kind timeout or unreachable), redirect problem (bad_redirect or redirect_loop), or the site answered with an error status (error_kind not_found, upstream_refused, upstream_rate_limited, upstream_error or unknown; upstream_status included only on this branch). All 502 bodies carry error, error_kind and next_step." }
+      }
+    },
+    post: {
+      summary: "Same conversion, URL in a JSON body",
+      description: "Body: {\"url\": \"https://example.com\"}. The optional format is still a query parameter (POST /v1/page-to-markdown?format=md). Same limits and response branches as GET.",
+      parameters: [
+        { name: "format", in: "query", required: false, schema: { type: "string", enum: ["md", "text"] } }
+      ],
+      requestBody: { required: true, content: { "application/json": { schema: { type: "object", properties: { url: { type: "string" } }, required: ["url"] } } } },
+      responses: {
+        200: { description: "Converted page.", content: { "application/json": { schema: { type: "object", properties: { url: { type: "string" }, title: { type: "string" }, markdown: { type: "string" }, chars: { type: "integer" }, remaining_today: { type: "integer" } }, required: ["url", "title", "markdown", "chars", "remaining_today"] } }, "text/markdown": { schema: { type: "string" } } } },
+        400: { description: "Missing, invalid or disallowed url." },
+        413: { description: "Page over 1.5 MB (error_kind too_large)." },
+        415: { description: "Content type is not HTML or plain text (error_kind non_html)." },
+        429: { description: "Daily free limit reached; resets 00:00 UTC." },
+        502: { description: "Fetch, redirect or upstream failure; body carries error, error_kind and next_step." }
+      }
+    }
+  } } });
 
 const PICK_SYN = { auth: ["auth", "login", "signin", "sign", "oauth", "users", "authentication", "sso", "passwordless"], email: ["email", "mail", "smtp", "newsletter", "transactional", "emails"], database: ["database", "postgres", "sql", "redis", "db", "sqlite", "mongo", "nosql", "storage"], hosting: ["host", "hosting", "deploy", "deployment", "serverless", "app", "website", "frontend", "backend"], llm: ["llm", "inference", "model", "models", "gpt", "chat", "completion", "ai", "language"], scraping: ["scrape", "scraping", "crawl", "crawler", "extract", "html", "serp"], search: ["search", "retrieval", "rag"], product_data: ["product", "products", "shopping", "ecommerce", "retail", "catalog", "price", "prices", "merchant", "offers"], storage: ["storage", "files", "file", "bucket", "object", "upload", "s3"], vector_db: ["vector", "embeddings", "embedding", "similarity", "rag"], embeddings: ["embedding", "embeddings", "rerank", "vector"], analytics: ["analytics", "tracking", "events"], error_monitoring: ["error", "errors", "crash", "exceptions", "bugs", "monitoring"], monitoring: ["uptime", "monitor", "monitoring", "cron", "heartbeat", "status"], queue: ["queue", "queues", "jobs", "background", "scheduler", "cron", "tasks"], ci: ["ci", "cd", "build", "pipeline", "actions", "deploy"], speech: ["speech", "voice", "tts", "stt", "transcribe", "transcription", "audio"], image: ["generate", "generation", "art", "diffusion"], stock_media: ["stock", "photo", "photos", "video", "pictures"], pdf: ["pdf", "document", "documents"], ocr: ["ocr", "scan", "text", "recognition"], forms: ["form", "forms", "contact", "submission", "submissions"], maps: ["map", "maps", "geocoding", "geocode", "location", "places", "address"], geoip: ["ip", "geolocation", "geoip"], weather: ["weather", "forecast"], news: ["news", "headlines", "articles"], screenshot: ["screenshot", "screenshots", "snapshot", "capture"], email_validation: ["validate", "validation", "verify"], phone_validation: ["phone", "number", "validation"], proxy: ["proxy", "proxies", "ip"], gpu: ["gpu", "training", "compute", "cuda"], cdn: ["cdn", "cache", "caching", "assets"] };
 const PICK_STOP = new Set(["a", "an", "the", "for", "to", "of", "and", "or", "in", "on", "my", "i", "need", "want", "free", "api", "service", "tool", "with", "that", "can", "app", "use", "using", "best", "good", "which", "what", "how", "something"]);
