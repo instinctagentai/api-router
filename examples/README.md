@@ -30,10 +30,26 @@ Point it at `https://api-router.instinctagentai.workers.dev/mcp`. Tools: `best_r
 
 ## curl
 
+Plain REST endpoints:
+
 ```bash
 curl 'https://api-router.instinctagentai.workers.dev/v1/best-route?task=scraping&budget=low'
 curl -X POST https://api-router.instinctagentai.workers.dev/v1/json-repair -H 'content-type: application/json' -d '{"text":"{a:1,}"}'
 ```
+
+Quick check of the MCP endpoint with raw JSON-RPC (standard MCP clients use the configs above):
+
+```bash
+curl -X POST https://api-router.instinctagentai.workers.dev/mcp \
+  -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+
+curl -X POST https://api-router.instinctagentai.workers.dev/mcp \
+  -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"convert_units","arguments":{"value":10,"from":"km","to":"mi"}}}'
+```
+
+The last call converts 10 km to about 6.214 miles.
 
 ## Python and LangChain
 
