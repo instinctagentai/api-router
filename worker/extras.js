@@ -551,8 +551,8 @@ Base URL: ${BASE}
 - GET /alerts.json and /alerts.xml : free-tier change events (ended, shrunk, no free tier found) with source, read date and free alternatives; webhook: POST /v1/alerts/subscribe (see /alerts)
 - GET /v1/pick?need=login%20for%20my%20app&limit=5 : keyword-matched catalog rows with source and read date (no LLM)
 - GET /openapi.json : OpenAPI description of the main endpoints
-- GET /v1/best-route?task=inference|scraping|gpu|storage|proxy&budget=low|fast : best provider for a task
-- GET /v1/health-route?category=llm|scraping|proxy|gpu : fastest healthy provider
+- GET /v1/best-route?task=inference|scraping|gpu|storage|proxy|pdf|monitoring&budget=low|fast : best provider for a task (storage is an alias of gpu)
+- GET /v1/health-route?category=llm|scraping|proxy|gpu|pdf|monitoring : fastest healthy provider (the MCP tool find_fastest_healthy_provider accepts only llm, scraping, proxy, gpu; best_route accepts every task except storage)
 - POST /v1/json-repair : body {"text": "...", "schema": {optional}} returns repaired JSON and validation errors
 - GET /v1/page-to-markdown?url=...&format=md : clean markdown of a public page (30 per IP per day)
 
