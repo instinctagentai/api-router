@@ -103,4 +103,4 @@
 
 Status rule: up = HTTP 200-399; degraded = the host answered but the probe URL returned a 4xx (often just a path that needs a key); rate_limited = 429; down = 5xx or no answer. Full rule: https://api-router.instinctagentai.workers.dev/uptime
 
-Generated 2026-12-11T04:58:44Z. Bonus descriptions are unverified unless bonus_verified is true.
+Some signup or credit links are referral links of the site operator. Generated 2026-12-11T04:58:44Z. Bonus descriptions are unverified unless bonus_verified is true.
