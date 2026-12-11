@@ -8,8 +8,8 @@ Base URL: https://api-router.instinctagentai.workers.dev
 
 ## Endpoints
 - GET /v1/catalog
-- GET /v1/best-route?task=inference|scraping|gpu|storage|proxy&budget=low|fast
-- GET /v1/health-route?category=llm|scraping|proxy|gpu
+- GET /v1/best-route?task=inference|scraping|gpu|storage|proxy|pdf|monitoring&budget=low|fast (storage is an alias of gpu)
+- GET /v1/health-route?category=llm|scraping|proxy|gpu|pdf|monitoring
 - POST /v1/json-repair with {"text":"...","schema":{optional}} : fixes broken JSON and validates against a JSON Schema subset
 - GET /v1/page-to-markdown?url=...&format=md : clean markdown from a public page, 30 requests per IP per day
 - /.well-known/agent-card.json : A2A agent card
@@ -19,6 +19,8 @@ Base URL: https://api-router.instinctagentai.workers.dev
 `npx mcp-api-router`
 
 Tools (14): best_route, catalog, pick_provider, find_fastest_healthy_provider, json_repair, page_to_markdown, check_quote, check_url, page_meta, check_email, convert_time, convert_units, convert_currency, send_feedback
+
+MCP tool enums are slightly narrower than the REST endpoints: best_route accepts the same tasks except storage (use gpu), and find_fastest_healthy_provider accepts only llm, scraping, proxy and gpu (REST also accepts pdf and monitoring).
 
 Example client config:
 
