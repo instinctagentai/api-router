@@ -9,7 +9,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://openrouter.ai",
       "referral_url": "https://openrouter.ai",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Pay per token, model prices vary. Free models (ID ends in :free): 20 requests/min and 50 requests/day; 1,000/day after buying 10 credits",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Pay per token, model prices vary. Free models (ID ends in :free): 20 requests/min and 50 requests/day; 1,000/day after buying 10 credits",
       "limits_source": "https://openrouter.ai/docs/api-reference/limits",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Several models available free with rate limits (unverified)",
@@ -18,11 +18,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 10,
+        "latency_ms": 9,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.091Z"
+        "last_checked_utc": "2026-12-11T04:30:02.518Z"
       }
     },
     {
@@ -33,7 +33,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.groq.com",
       "referral_url": "https://console.groq.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Docs list base limits per model, for example openai/gpt-oss-20b: 30 requests/min, 1,000/day, 200K tokens/day. Your account's limits page is the exact source",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Docs list base limits per model, for example openai/gpt-oss-20b: 30 requests/min, 1,000/day, 200K tokens/day. Your account's limits page is the exact source",
       "limits_source": "https://console.groq.com/docs/rate-limits",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Free tier with rate limits, no card (unverified)",
@@ -42,11 +42,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 62,
+        "latency_ms": 70,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.898Z"
+        "last_checked_utc": "2026-12-11T04:45:02.711Z"
       }
     },
     {
@@ -58,7 +58,7 @@
       "official_url": "https://www.firecrawl.dev",
       "referral_url": "https://firecrawl.link/instinct-agent-ai",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobby $19/month ($16/month billed annually); free plan $0, no card",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobby $19/month ($16/month billed annually); free plan $0, no card",
       "limits_source": "https://www.firecrawl.dev/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "New users get 10% off their first purchase (per Firecrawl partner program page)",
@@ -67,11 +67,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 180,
+        "latency_ms": 497,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.060Z"
+        "last_checked_utc": "2026-12-11T04:15:03.020Z"
       }
     },
     {
@@ -83,7 +83,7 @@
       "official_url": "https://www.scraperapi.com",
       "referral_url": "https://www.scraperapi.com/?fp_ref=instinct-7f1897",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-11-30 (10 days old): not verified",
+      "free_tier_and_limits": "As of 2026-11-30 (11 days old): not verified",
       "limits_source": "https://www.scraperapi.com/pricing/",
       "last_checked": "2026-11-30",
       "user_bonus_description": "Free trial requests (unverified)",
@@ -92,11 +92,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 448,
+        "latency_ms": 157,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.529Z"
+        "last_checked_utc": "2026-12-11T04:30:02.666Z"
       }
     },
     {
@@ -108,7 +108,7 @@
       "official_url": "https://www.runpod.io",
       "referral_url": "https://runpod.io?ref=fadcvasl",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): GPU cloud billed per hour as listed: H100 PCIe $2.89/hr, H100 SXM $4.39/hr",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): GPU cloud billed per hour as listed: H100 PCIe $2.89/hr, H100 SXM $4.39/hr",
       "limits_source": "https://www.runpod.io/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "New users get a one-time credit of $5-$500 after adding $10 for the first time (per Runpod referral page)",
@@ -117,11 +117,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 44,
+        "latency_ms": 13,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.880Z"
+        "last_checked_utc": "2026-12-11T04:45:02.654Z"
       }
     },
     {
@@ -132,7 +132,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://modal.com",
       "referral_url": "https://modal.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Starter plan includes $30/month free credits (per-second billing beyond that)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Starter plan includes $30/month free credits (per-second billing beyond that)",
       "limits_source": "https://modal.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Monthly free compute credit (unverified)",
@@ -141,11 +141,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 115,
+        "latency_ms": 703,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.995Z"
+        "last_checked_utc": "2026-12-11T04:15:03.226Z"
       }
     },
     {
@@ -157,7 +157,7 @@
       "official_url": "https://pdf.co",
       "referral_url": "https://app.pdf.co/?via=instinct",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Lowest listed plan $8.99/month when billed annually",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Lowest listed plan $8.99/month when billed annually",
       "limits_source": "https://pdf.co/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Free tier details not verified, check the provider page (unverified)",
@@ -166,11 +166,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 344,
+        "latency_ms": 712,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.425Z"
+        "last_checked_utc": "2026-12-11T04:30:03.221Z"
       }
     },
     {
@@ -182,7 +182,7 @@
       "official_url": "https://uptimerobot.com",
       "referral_url": "https://uptimerobot.com/?red=instin",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free $0/month; Solo from $144/year",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free $0/month; Solo from $144/year",
       "limits_source": "https://uptimerobot.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Free plan with 50 monitors and 5-minute checks (per UptimeRobot's affiliate listing, unverified)",
@@ -191,11 +191,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 280,
+        "latency_ms": 461,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.116Z"
+        "last_checked_utc": "2026-12-11T04:45:03.102Z"
       }
     },
     {
@@ -206,7 +206,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://aistudio.google.com",
       "referral_url": "https://aistudio.google.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free tier with free input and output tokens on some models; some newer models (for example Gemini 4 Carbon and Gemini 4 Argon) are not available on the free tier. Per-model free limits not verified here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free tier with free input and output tokens on some models; some newer models (for example Gemini 4 Carbon and Gemini 4 Argon) are not available on the free tier. Per-model free limits not verified here",
       "limits_source": "https://ai.google.dev/gemini-api/docs/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -215,11 +215,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 39,
+        "latency_ms": 165,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.919Z"
+        "last_checked_utc": "2026-12-11T04:15:02.688Z"
       }
     },
     {
@@ -230,7 +230,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dash.cloudflare.com/sign-up",
       "referral_url": "https://dash.cloudflare.com/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free allocation of 10,000 Neurons per day on the Workers Free plan; Workers Paid is $0.011 per 1,000 Neurons above that",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free allocation of 10,000 Neurons per day on the Workers Free plan; Workers Paid is $0.011 per 1,000 Neurons above that",
       "limits_source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -239,11 +239,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 4,
+        "latency_ms": 7,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.085Z"
+        "last_checked_utc": "2026-12-11T04:30:02.516Z"
       }
     },
     {
@@ -254,7 +254,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://cloud.cerebras.ai",
       "referral_url": "https://cloud.cerebras.ai",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): No permanent free tier. New accounts get a $5 Free Trial credit after adding a verified payment method; credits expire 30 days after grant",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): No permanent free tier. New accounts get a $5 Free Trial credit after adding a verified payment method; credits expire 30 days after grant",
       "limits_source": "https://inference-docs.cerebras.ai/support/rate-limits",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -263,11 +263,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 77,
+        "latency_ms": 29,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.913Z"
+        "last_checked_utc": "2026-12-11T04:45:02.670Z"
       }
     },
     {
@@ -278,7 +278,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://supabase.com/dashboard",
       "referral_url": "https://supabase.com/dashboard",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month: 500 MB database, 50,000 monthly active users for auth; free projects are paused after 1 week of inactivity",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month: 500 MB database, 50,000 monthly active users for auth; free projects are paused after 1 week of inactivity",
       "limits_source": "https://supabase.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -287,11 +287,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 152,
+        "latency_ms": 174,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.032Z"
+        "last_checked_utc": "2026-12-11T04:15:02.697Z"
       }
     },
     {
@@ -302,7 +302,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.neon.tech",
       "referral_url": "https://console.neon.tech",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0, no time limit and no credit card: 100 projects, 100 CU-hours per month per project, 1 GB storage per project",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0, no time limit and no credit card: 100 projects, 100 CU-hours per month per project, 1 GB storage per project",
       "limits_source": "https://neon.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -311,11 +311,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 121,
+        "latency_ms": 412,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.202Z"
+        "last_checked_utc": "2026-12-11T04:30:02.921Z"
       }
     },
     {
@@ -326,7 +326,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.upstash.com",
       "referral_url": "https://console.upstash.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month: 250 MB max data size and 10 GB max bandwidth listed; pay as you go is $0.20 per 100K commands",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month: 250 MB max data size and 10 GB max bandwidth listed; pay as you go is $0.20 per 100K commands",
       "limits_source": "https://upstash.com/pricing/redis",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -335,11 +335,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 204,
+        "latency_ms": 85,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.040Z"
+        "last_checked_utc": "2026-12-11T04:45:02.726Z"
       }
     },
     {
@@ -350,7 +350,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://resend.com/signup",
       "referral_url": "https://resend.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month with 3,000 emails per month for transactional email; Pro is $20/month for 50,000. The Free plan is limited to 100 emails per day",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month with 3,000 emails per month for transactional email; Pro is $20/month for 50,000. The Free plan is limited to 100 emails per day",
       "limits_source": "https://resend.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -359,11 +359,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 50,
+        "latency_ms": 145,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.930Z"
+        "last_checked_utc": "2026-12-11T04:15:02.668Z"
       }
     },
     {
@@ -374,7 +374,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.cohere.com",
       "referral_url": "https://dashboard.cohere.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free evaluation (trial) keys, limited to 1,000 API calls a month; rerank trial limit 10 requests/min. Production keys are paid",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free evaluation (trial) keys, limited to 1,000 API calls a month; rerank trial limit 10 requests/min. Production keys are paid",
       "limits_source": "https://docs.cohere.com/docs/rate-limits",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -383,11 +383,11 @@
       "health": {
         "state": "degraded",
         "status_code": 405,
-        "latency_ms": 50,
+        "latency_ms": 241,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.131Z"
+        "last_checked_utc": "2026-12-11T04:30:02.750Z"
       }
     },
     {
@@ -398,7 +398,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.deepgram.com/signup",
       "referral_url": "https://console.deepgram.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): $200 free credit, no credit card, does not expire per the page (about 43,000 minutes of Nova-3 transcription), then pay as you go",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): $200 free credit, no credit card, does not expire per the page (about 43,000 minutes of Nova-3 transcription), then pay as you go",
       "limits_source": "https://deepgram.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -407,11 +407,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 133,
+        "latency_ms": 277,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.969Z"
+        "last_checked_utc": "2026-12-11T04:45:02.918Z"
       }
     },
     {
@@ -422,7 +422,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.assemblyai.com/dashboard/signup",
       "referral_url": "https://www.assemblyai.com/dashboard/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): $50 in free credits, no credit card required; free-tier and pay-as-you-go differ on concurrency",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): $50 in free credits, no credit card required; free-tier and pay-as-you-go differ on concurrency",
       "limits_source": "https://www.assemblyai.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -431,11 +431,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 302,
+        "latency_ms": 751,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.182Z"
+        "last_checked_utc": "2026-12-11T04:15:03.274Z"
       }
     },
     {
@@ -446,7 +446,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://elevenlabs.io/app/sign-up",
       "referral_url": "https://elevenlabs.io/app/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan includes 10,000 characters on Eleven v4, v3 and Multilingual v2, 20,000 on Turbo-class models, 4.5 hours of Scribe batch and 2.5 hours of realtime. Voice Library voices are not usable through the API on Free. Billing period not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan includes 10,000 characters on Eleven v4, v3 and Multilingual v2, 20,000 on Turbo-class models, 4.5 hours of Scribe batch and 2.5 hours of realtime. Voice Library voices are not usable through the API on Free. Billing period not verified",
       "limits_source": "https://elevenlabs.io/pricing/api",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -455,11 +455,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 46,
+        "latency_ms": 270,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.127Z"
+        "last_checked_utc": "2026-12-11T04:30:02.779Z"
       }
     },
     {
@@ -470,7 +470,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://ocr.space/ocrapi",
       "referral_url": "https://ocr.space/ocrapi",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 25,000 conversions for Engine 1/2 plus 1,000 for Engine 3 (monthly limits per the page); PRO is 300,000 plus 30,000",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 25,000 conversions for Engine 1/2 plus 1,000 for Engine 3 (monthly limits per the page); PRO is 300,000 plus 30,000",
       "limits_source": "https://ocr.space/ocrapi",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -479,11 +479,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 653,
+        "latency_ms": 456,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.489Z"
+        "last_checked_utc": "2026-12-11T04:45:03.097Z"
       }
     },
     {
@@ -494,7 +494,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://huggingface.co/join",
       "referral_url": "https://huggingface.co/join",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Static Spaces are free for everyone. Gradio and Docker Spaces that run on compute need a paid plan to create (PRO for personal accounts); free personal accounts can host up to 2 Gradio Spaces on ZeroGPU. Default environment is 16 GB RAM, 2 CPU cores and 50 GB non-persistent disk; paid GPUs start at $0.40 per hour listed",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Static Spaces are free for everyone. Gradio and Docker Spaces that run on compute need a paid plan to create (PRO for personal accounts); free personal accounts can host up to 2 Gradio Spaces on ZeroGPU. Default environment is 16 GB RAM, 2 CPU cores and 50 GB non-persistent disk; paid GPUs start at $0.40 per hour listed",
       "limits_source": "https://huggingface.co/docs/hub/spaces-overview",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -503,11 +503,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 21,
+        "latency_ms": 159,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.901Z"
+        "last_checked_utc": "2026-12-11T04:15:02.682Z"
       }
     },
     {
@@ -518,7 +518,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://vercel.com/signup",
       "referral_url": "https://vercel.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobby plan is free ($0/mo); Pro and Enterprise are paid. Hobby included usage per month: 100 GB Fast Data Transfer, 1,000,000 CDN requests, 1,000,000 function invocations, 4 CPU-hrs Active CPU, 360 GB-hrs provisioned memory, 5,000 image transformations. Over the limit you wait about 30 days to use the feature again",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobby plan is free ($0/mo); Pro and Enterprise are paid. Hobby included usage per month: 100 GB Fast Data Transfer, 1,000,000 CDN requests, 1,000,000 function invocations, 4 CPU-hrs Active CPU, 360 GB-hrs provisioned memory, 5,000 image transformations. Over the limit you wait about 30 days to use the feature again",
       "limits_source": "https://vercel.com/docs/plans/hobby",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -527,11 +527,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 154,
+        "latency_ms": 152,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.235Z"
+        "last_checked_utc": "2026-12-11T04:30:02.661Z"
       }
     },
     {
@@ -542,7 +542,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://app.netlify.com/signup",
       "referral_url": "https://app.netlify.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan is $0 with 300 credits included per billing cycle; unused monthly credits do not roll over. The next plan has 1,000 credits",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan is $0 with 300 credits included per billing cycle; unused monthly credits do not roll over. The next plan has 1,000 credits",
       "limits_source": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -551,11 +551,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 126,
+        "latency_ms": 43,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.962Z"
+        "last_checked_utc": "2026-12-11T04:45:02.684Z"
       }
     },
     {
@@ -566,7 +566,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dash.cloudflare.com/sign-up",
       "referral_url": "https://dash.cloudflare.com/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free each month: 10 GB-month storage, 1 million Class A and 10 million Class B operations; egress to the internet is free",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free each month: 10 GB-month storage, 1 million Class A and 10 million Class B operations; egress to the internet is free",
       "limits_source": "https://developers.cloudflare.com/r2/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -575,11 +575,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 4,
+        "latency_ms": 7,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.884Z"
+        "last_checked_utc": "2026-12-11T04:15:02.530Z"
       }
     },
     {
@@ -590,7 +590,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.backblaze.com/cloud-storage",
       "referral_url": "https://www.backblaze.com/cloud-storage",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): The first 10 GB of storage is always free, and Class A, B and C API calls are free for pay-as-you-go customers. Beyond that, pay as you go from $6.95 per TB per month is listed, with free egress up to 3x storage",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): The first 10 GB of storage is always free, and Class A, B and C API calls are free for pay-as-you-go customers. Beyond that, pay as you go from $6.95 per TB per month is listed, with free egress up to 3x storage",
       "limits_source": "https://backblaze.com/cloud-storage/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -599,11 +599,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 88,
+        "latency_ms": 166,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.169Z"
+        "last_checked_utc": "2026-12-11T04:30:02.675Z"
       }
     },
     {
@@ -614,7 +614,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.clerk.com/sign-up",
       "referral_url": "https://dashboard.clerk.com/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan includes 50,000 monthly retained users per app (users count only if they return after their first 24 hours); Pro is $25/mo ($20/mo annual)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan includes 50,000 monthly retained users per app (users count only if they return after their first 24 hours); Pro is $25/mo ($20/mo annual)",
       "limits_source": "https://clerk.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -623,11 +623,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 178,
+        "latency_ms": 163,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.014Z"
+        "last_checked_utc": "2026-12-11T04:45:02.804Z"
       }
     },
     {
@@ -638,7 +638,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.exa.ai",
       "referral_url": "https://dashboard.exa.ai",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: $10 of credits per month (about 2,500 Lite searches) plus a $10 bonus, no payment method required",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: $10 of credits per month (about 2,500 Lite searches) plus a $10 bonus, no payment method required",
       "limits_source": "https://exa.ai/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -647,11 +647,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 66,
+        "latency_ms": 203,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.946Z"
+        "last_checked_utc": "2026-12-11T04:15:02.726Z"
       }
     },
     {
@@ -663,7 +663,7 @@
       "official_url": "https://railway.com",
       "referral_url": "https://railway.com?referralCode=u6CRXQ",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free Trial: $5 one-time credit for 30 days, no card. Free plan: $0 with $1/month usage credit, services sleep after inactivity. Hobby $5/month, Pro $20/month per workspace",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free Trial: $5 one-time credit for 30 days, no card. Free plan: $0 with $1/month usage credit, services sleep after inactivity. Hobby $5/month, Pro $20/month per workspace",
       "limits_source": "https://railway.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Anyone who signs up with the referral link gets $20 in credits per the Railway referral page",
@@ -672,11 +672,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 144,
+        "latency_ms": 145,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.225Z"
+        "last_checked_utc": "2026-12-11T04:30:02.654Z"
       }
     },
     {
@@ -687,7 +687,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.voyageai.com",
       "referral_url": "https://dashboard.voyageai.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4 and voyage-code-3 (or 50 million for older listed models) are free for every account, then priced per token. Rerank 2.5 models also list 200 million free tokens",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4 and voyage-code-3 (or 50 million for older listed models) are free for every account, then priced per token. Rerank 2.5 models also list 200 million free tokens",
       "limits_source": "https://docs.voyageai.com/docs/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -696,11 +696,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 85,
+        "latency_ms": 109,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.921Z"
+        "last_checked_utc": "2026-12-11T04:45:02.750Z"
       }
     },
     {
@@ -711,7 +711,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://cloud.qdrant.io/signup",
       "referral_url": "https://cloud.qdrant.io/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free tier, free forever per the page: 0.5 vCPU, 1 GB RAM, 4 GB disk, with free cloud inference on selected models",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free tier, free forever per the page: 0.5 vCPU, 1 GB RAM, 4 GB disk, with free cloud inference on selected models",
       "limits_source": "https://qdrant.tech/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -720,11 +720,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 275,
+        "latency_ms": 474,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.155Z"
+        "last_checked_utc": "2026-12-11T04:15:02.997Z"
       }
     },
     {
@@ -735,7 +735,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://turso.tech/app",
       "referral_url": "https://turso.tech/app",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month, no credit card: 100 databases, 5GB storage, 500 million rows read, 10 million rows written and 3GB syncs per month. Developer plan $4.99/month",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month, no credit card: 100 databases, 5GB storage, 500 million rows read, 10 million rows written and 3GB syncs per month. Developer plan $4.99/month",
       "limits_source": "https://turso.tech/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -744,11 +744,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 217,
+        "latency_ms": 169,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.298Z"
+        "last_checked_utc": "2026-12-11T04:30:02.678Z"
       }
     },
     {
@@ -759,7 +759,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.mongodb.com/cloud/atlas/register",
       "referral_url": "https://www.mongodb.com/cloud/atlas/register",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free cluster M0: 512 MB storage, shared RAM and vCPU, free forever per the page",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free cluster M0: 512 MB storage, shared RAM and vCPU, free forever per the page",
       "limits_source": "https://www.mongodb.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -768,11 +768,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 127,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.965Z"
+        "last_checked_utc": "2026-12-11T04:45:02.768Z"
       }
     },
     {
@@ -783,7 +783,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.firebase.google.com",
       "referral_url": "https://console.firebase.google.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Spark plan has no-cost usage limits and needs no payment method; Blaze is pay as you go and, if eligible, may include $300 in free credit. Per-product quotas not verified here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Spark plan has no-cost usage limits and needs no payment method; Blaze is pay as you go and, if eligible, may include $300 in free credit. Per-product quotas not verified here",
       "limits_source": "https://firebase.google.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -792,11 +792,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 751,
+        "latency_ms": 646,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.631Z"
+        "last_checked_utc": "2026-12-11T04:15:03.169Z"
       }
     },
     {
@@ -807,7 +807,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://auth0.com/signup",
       "referral_url": "https://auth0.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month for up to 25,000 monthly active users; Essentials starts at $35/month (B2C)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month for up to 25,000 monthly active users; Essentials starts at $35/month (B2C)",
       "limits_source": "https://auth0.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -816,11 +816,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 56,
+        "latency_ms": 84,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.137Z"
+        "last_checked_utc": "2026-12-11T04:30:02.593Z"
       }
     },
     {
@@ -831,7 +831,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://app.brevo.com/account/register",
       "referral_url": "https://app.brevo.com/account/register",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan, no credit card: up to 300 emails per day once your account is approved for sending",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan, no credit card: up to 300 emails per day once your account is approved for sending",
       "limits_source": "https://www.brevo.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -840,11 +840,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 140,
+        "latency_ms": 158,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.976Z"
+        "last_checked_utc": "2026-12-11T04:45:02.799Z"
       }
     },
     {
@@ -855,7 +855,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.render.com/register",
       "referral_url": "https://dashboard.render.com/register",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobby workspace is $0/month plus compute; free compute plan has 0.1 CPU and 512 MB RAM. Free instances get 750 instance hours per workspace per calendar month; a free web service spins down after 15 minutes without traffic; free Render Postgres expires 30 days after creation (https://render.com/docs/free)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobby workspace is $0/month plus compute; free compute plan has 0.1 CPU and 512 MB RAM. Free instances get 750 instance hours per workspace per calendar month; a free web service spins down after 15 minutes without traffic; free Render Postgres expires 30 days after creation (https://render.com/docs/free)",
       "limits_source": "https://render.com/docs/free",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -864,11 +864,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 81,
+        "latency_ms": 254,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.961Z"
+        "last_checked_utc": "2026-12-11T04:15:02.777Z"
       }
     },
     {
@@ -879,7 +879,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://platform.stability.ai",
       "referral_url": "https://platform.stability.ai",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): New accounts get 25 free credits (1 credit = $0.01, so about $0.25); more credits are bought on the account page",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): New accounts get 25 free credits (1 credit = $0.01, so about $0.25); more credits are bought on the account page",
       "limits_source": "https://platform.stability.ai/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -888,11 +888,11 @@
       "health": {
         "state": "degraded",
         "status_code": 405,
-        "latency_ms": 69,
+        "latency_ms": 970,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.150Z"
+        "last_checked_utc": "2026-12-11T04:30:03.479Z"
       }
     },
     {
@@ -903,7 +903,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://apify.com",
       "referral_url": "https://apify.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month with $5 of included usage per month; paid plans bill compute units at $0.2 per CU (Free and Starter) down to $0.13 (Business)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month with $5 of included usage per month; paid plans bill compute units at $0.2 per CU (Free and Starter) down to $0.13 (Business)",
       "limits_source": "https://apify.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -912,11 +912,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 196,
+        "latency_ms": 36,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.032Z"
+        "last_checked_utc": "2026-12-11T04:45:02.677Z"
       }
     },
     {
@@ -927,7 +927,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.scrapingbee.com",
       "referral_url": "https://www.scrapingbee.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Paid plans listed from $49/month (Freelance) to $249/month; API credits are valid for one month and do not roll over; JS rendering costs 5 credits per request. A free trial is not verified here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Paid plans listed from $49/month (Freelance) to $249/month; API credits are valid for one month and do not roll over; JS rendering costs 5 credits per request. A free trial is not verified here",
       "limits_source": "https://www.scrapingbee.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -936,11 +936,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 484,
+        "latency_ms": 163,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.364Z"
+        "last_checked_utc": "2026-12-11T04:15:02.686Z"
       }
     },
     {
@@ -951,7 +951,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.deno.com",
       "referral_url": "https://console.deno.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month: 1M requests per month, 20 GiB egress, 10 hours of active CPU; Pro is $20/month",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month: 1M requests per month, 20 GiB egress, 10 hours of active CPU; Pro is $20/month",
       "limits_source": "https://deno.com/deploy/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -960,11 +960,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 90,
+        "latency_ms": 123,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.171Z"
+        "last_checked_utc": "2026-12-11T04:30:02.632Z"
       }
     },
     {
@@ -975,7 +975,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://account.postmarkapp.com/sign_up",
       "referral_url": "https://account.postmarkapp.com/sign_up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan to test your integration: 100 emails per month",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan to test your integration: 100 emails per month",
       "limits_source": "https://postmarkapp.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -984,11 +984,11 @@
       "health": {
         "state": "up",
         "status_code": 302,
-        "latency_ms": 118,
+        "latency_ms": 53,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.954Z"
+        "last_checked_utc": "2026-12-11T04:45:02.694Z"
       }
     },
     {
@@ -999,7 +999,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://signup.mailgun.com/new/signup",
       "referral_url": "https://signup.mailgun.com/new/signup",
-      "free_tier_and_limits": "As of 2026-11-25 (15 days old, may be stale): not verified",
+      "free_tier_and_limits": "As of 2026-11-25 (16 days old, may be stale): not verified",
       "limits_source": "https://www.mailgun.com/pricing/",
       "last_checked": "2026-11-25",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1008,11 +1008,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 134,
+        "latency_ms": 572,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.014Z"
+        "last_checked_utc": "2026-12-11T04:15:03.095Z"
       }
     },
     {
@@ -1023,7 +1023,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://posthog.com/signup",
       "referral_url": "https://posthog.com/signup",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free every month, resets monthly, same allowance with or without a card: 1M analytics events and 5K session recordings listed; more than that needs a card",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free every month, resets monthly, same allowance with or without a card: 1M analytics events and 5K session recordings listed; more than that needs a card",
       "limits_source": "https://posthog.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1032,11 +1032,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 186,
+        "latency_ms": 473,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.267Z"
+        "last_checked_utc": "2026-12-11T04:30:02.982Z"
       }
     },
     {
@@ -1047,7 +1047,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://sentry.io/signup/",
       "referral_url": "https://sentry.io/signup/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Developer plan is free for solo developers (one user, error monitoring and tracing). Event quotas not verified here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Developer plan is free for solo developers (one user, error monitoring and tracing). Event quotas not verified here",
       "limits_source": "https://sentry.io/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1056,11 +1056,11 @@
       "health": {
         "state": "up",
         "status_code": 302,
-        "latency_ms": 56,
+        "latency_ms": 65,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.892Z"
+        "last_checked_utc": "2026-12-11T04:45:02.706Z"
       }
     },
     {
@@ -1071,7 +1071,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://console.upstash.com",
       "referral_url": "https://console.upstash.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan $0/month: 1,000 messages per day, 50 GB bandwidth, 1 MB max message size; pay as you go is $1 per 100K messages",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan $0/month: 1,000 messages per day, 50 GB bandwidth, 1 MB max message size; pay as you go is $1 per 100K messages",
       "limits_source": "https://upstash.com/pricing/qstash",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1080,11 +1080,11 @@
       "health": {
         "state": "degraded",
         "status_code": 404,
-        "latency_ms": 501,
+        "latency_ms": 141,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.381Z"
+        "last_checked_utc": "2026-12-11T04:15:02.664Z"
       }
     },
     {
@@ -1095,7 +1095,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dashboard.algolia.com/users/sign_up",
       "referral_url": "https://dashboard.algolia.com/users/sign_up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan lists 10K search requests per month and 50K records, with 10,000 rules per index. Other limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan lists 10K search requests per month and 50K records, with 10,000 rules per index. Other limits were not verified",
       "limits_source": "https://www.algolia.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1104,11 +1104,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 225,
+        "latency_ms": 610,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.306Z"
+        "last_checked_utc": "2026-12-11T04:30:03.119Z"
       }
     },
     {
@@ -1119,7 +1119,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://cloud.meilisearch.com",
       "referral_url": "https://cloud.meilisearch.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): No free cloud plan on the page: Cloud starts at $20/month with a 14-day free trial. The open-source engine can be self-hosted for free",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): No free cloud plan on the page: Cloud starts at $20/month with a 14-day free trial. The open-source engine can be self-hosted for free",
       "limits_source": "https://www.meilisearch.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1128,11 +1128,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 203,
+        "latency_ms": 58,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.039Z"
+        "last_checked_utc": "2026-12-11T04:45:02.699Z"
       }
     },
     {
@@ -1143,7 +1143,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://circleci.com/signup/",
       "referral_url": "https://circleci.com/signup/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: up to 6,000 build minutes on a small Docker resource class, up to 5 active users a month, no credit card required. Other limits not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: up to 6,000 build minutes on a small Docker resource class, up to 5 active users a month, no credit card required. Other limits not verified",
       "limits_source": "https://circleci.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1152,11 +1152,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 112,
+        "latency_ms": 273,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:02.992Z"
+        "last_checked_utc": "2026-12-11T04:15:02.796Z"
       }
     },
     {
@@ -1167,7 +1167,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://github.com/features/actions",
       "referral_url": "https://github.com/features/actions",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Standard GitHub-hosted runners are free in public repositories. GitHub Free accounts get $12 of included compute usage a month for private repositories, counted in dollars and not minutes",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Standard GitHub-hosted runners are free in public repositories. GitHub Free accounts get $12 of included compute usage a month for private repositories, counted in dollars and not minutes",
       "limits_source": "https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1176,11 +1176,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 103,
+        "latency_ms": 120,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.184Z"
+        "last_checked_utc": "2026-12-11T04:30:02.629Z"
       }
     },
     {
@@ -1191,7 +1191,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dash.cloudflare.com/sign-up",
       "referral_url": "https://dash.cloudflare.com/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan at $0 a month, described as for personal or hobby projects that are not business-critical. Individual limits not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan at $0 a month, described as for personal or hobby projects that are not business-critical. Individual limits not verified",
       "limits_source": "https://www.cloudflare.com/plans/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1200,11 +1200,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 149,
+        "latency_ms": 34,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.985Z"
+        "last_checked_utc": "2026-12-11T04:45:02.675Z"
       }
     },
     {
@@ -1215,7 +1215,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.mixedbread.com",
       "referral_url": "https://www.mixedbread.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Starter plan is free with $5 in one-time credits and no card required. Paid plan is $20 a month, then pay-as-you-go. Per-model rates not copied here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Starter plan is free with $5 in one-time credits and no card required. Paid plan is $20 a month, then pay-as-you-go. Per-model rates not copied here",
       "limits_source": "https://www.mixedbread.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1224,11 +1224,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 276,
+        "latency_ms": 366,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.156Z"
+        "last_checked_utc": "2026-12-11T04:15:02.889Z"
       }
     },
     {
@@ -1240,7 +1240,7 @@
       "official_url": "https://www.scrapingdog.com",
       "referral_url": "https://www.scrapingdog.com/?deal=instinctagentai-9d007f",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 request credits, no credit card required. Lite is $40 a month with 200,000 request credits",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 request credits, no credit card required. Lite is $40 a month with 200,000 request credits",
       "limits_source": "https://www.scrapingdog.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1249,11 +1249,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 18,
+        "latency_ms": 50,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.099Z"
+        "last_checked_utc": "2026-12-11T04:30:02.559Z"
       }
     },
     {
@@ -1264,7 +1264,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://grafana.com/auth/sign-up/create-user",
       "referral_url": "https://grafana.com/auth/sign-up/create-user",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan is listed as always $0, with all Grafana Cloud services under usage limits. The 14 days retention figure was not found on the page and is not verified. Exact usage limits not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan is listed as always $0, with all Grafana Cloud services under usage limits. The 14 days retention figure was not found on the page and is not verified. Exact usage limits not verified",
       "limits_source": "https://grafana.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1273,11 +1273,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 50,
+        "latency_ms": 69,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.886Z"
+        "last_checked_utc": "2026-12-11T04:45:02.710Z"
       }
     },
     {
@@ -1288,7 +1288,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.checklyhq.com/",
       "referral_url": "https://www.checklyhq.com/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobby plan is $0 a month: 10 uptime monitors at a 2 minute maximum frequency from 6 locations, with 1,000 browser/Playwright checks and 10,000 API checks listed. The billing period for those check counts is not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobby plan is $0 a month: 10 uptime monitors at a 2 minute maximum frequency from 6 locations, with 1,000 browser/Playwright checks and 10,000 API checks listed. The billing period for those check counts is not verified",
       "limits_source": "https://www.checklyhq.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1297,11 +1297,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 291,
+        "latency_ms": 329,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.171Z"
+        "last_checked_utc": "2026-12-11T04:15:02.852Z"
       }
     },
     {
@@ -1312,7 +1312,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://healthchecks.io/",
       "referral_url": "https://healthchecks.io/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobbyist plan is $0 a month. Its check limits were not read from the page, so they are not verified. The page says Hobbyist and Supporter have the same limits, and multiple accounts to get around them count as abuse",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobbyist plan is $0 a month. Its check limits were not read from the page, so they are not verified. The page says Hobbyist and Supporter have the same limits, and multiple accounts to get around them count as abuse",
       "limits_source": "https://healthchecks.io/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1321,11 +1321,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 585,
+        "latency_ms": 128,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.666Z"
+        "last_checked_utc": "2026-12-11T04:30:02.637Z"
       }
     },
     {
@@ -1336,7 +1336,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://developers.cloudflare.com/queues/",
       "referral_url": "https://developers.cloudflare.com/queues/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): On the Workers Free plan: 10,000 standard operations a day, up to 10,000 queues per account and 24 hour message retention (not configurable). Paid plan has 1,000,000 operations a month then $0.40 per million",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): On the Workers Free plan: 10,000 standard operations a day, up to 10,000 queues per account and 24 hour message retention (not configurable). Paid plan has 1,000,000 operations a month then $0.40 per million",
       "limits_source": "https://developers.cloudflare.com/queues/platform/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1349,7 +1349,7 @@
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.871Z"
+        "last_checked_utc": "2026-12-11T04:45:02.676Z"
       }
     },
     {
@@ -1361,7 +1361,7 @@
       "official_url": "https://scrapestack.com",
       "referral_url": "https://scrapestack.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-6527e5",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 API requests per month with basic API functionality. Concurrent requests and premium proxies need a paid plan. Paid prices not read, not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 API requests per month with basic API functionality. Concurrent requests and premium proxies need a paid plan. Paid prices not read, not verified",
       "limits_source": "https://scrapestack.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1370,11 +1370,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 412,
+        "latency_ms": 499,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.292Z"
+        "last_checked_utc": "2026-12-11T04:15:03.022Z"
       }
     },
     {
@@ -1386,7 +1386,7 @@
       "official_url": "https://serpstack.com",
       "referral_url": "https://serpstack.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-d942d4",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 searches per month with basic API functionality. Other search engines than Google and HTTPS need a paid plan. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 searches per month with basic API functionality. Other search engines than Google and HTTPS need a paid plan. Paid prices not verified",
       "limits_source": "https://serpstack.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1395,11 +1395,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 489,
+        "latency_ms": 861,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.570Z"
+        "last_checked_utc": "2026-12-11T04:30:03.370Z"
       }
     },
     {
@@ -1411,7 +1411,7 @@
       "official_url": "https://mediastack.com",
       "referral_url": "https://mediastack.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-106415",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: $0 a month, listed as free forever, 100 calls a month. Paid plans not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: $0 a month, listed as free forever, 100 calls a month. Paid plans not verified",
       "limits_source": "https://mediastack.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1420,11 +1420,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 278,
+        "latency_ms": 310,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.114Z"
+        "last_checked_utc": "2026-12-11T04:45:02.951Z"
       }
     },
     {
@@ -1436,7 +1436,7 @@
       "official_url": "https://positionstack.com",
       "referral_url": "https://positionstack.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-071a8f",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: $0 a month, 100 requests, listed for personal use. Commercial use needs a paid plan, details not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: $0 a month, 100 requests, listed for personal use. Commercial use needs a paid plan, details not verified",
       "limits_source": "https://positionstack.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1445,11 +1445,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 458,
+        "latency_ms": 631,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.338Z"
+        "last_checked_utc": "2026-12-11T04:15:03.154Z"
       }
     },
     {
@@ -1461,7 +1461,7 @@
       "official_url": "https://ipapi.com",
       "referral_url": "https://ipapi.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-138556",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: $0 a month, 100 lookups, with limited requests per the page. Whether the 100 resets monthly is not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: $0 a month, 100 lookups, with limited requests per the page. Whether the 100 resets monthly is not verified",
       "limits_source": "https://ipapi.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1470,11 +1470,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 373,
+        "latency_ms": 798,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.454Z"
+        "last_checked_utc": "2026-12-11T04:30:03.307Z"
       }
     },
     {
@@ -1485,7 +1485,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://formspree.io",
       "referral_url": "https://formspree.io",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: $0 a month, limited to 50 submissions a month, listed for testing and development. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: $0 a month, limited to 50 submissions a month, listed for testing and development. Paid prices not verified",
       "limits_source": "https://formspree.io/plans",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1494,11 +1494,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 136,
+        "latency_ms": 178,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.972Z"
+        "last_checked_utc": "2026-12-11T04:45:02.819Z"
       }
     },
     {
@@ -1509,7 +1509,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://web3forms.com",
       "referral_url": "https://web3forms.com",
-      "free_tier_and_limits": "As of 2026-11-25 (15 days old, may be stale): not verified",
+      "free_tier_and_limits": "As of 2026-11-25 (16 days old, may be stale): not verified",
       "limits_source": "https://web3forms.com/pricing",
       "last_checked": "2026-11-25",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1518,11 +1518,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 146,
+        "latency_ms": 198,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.026Z"
+        "last_checked_utc": "2026-12-11T04:15:02.721Z"
       }
     },
     {
@@ -1533,7 +1533,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://developers.cloudflare.com/vectorize/",
       "referral_url": "https://developers.cloudflare.com/vectorize/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): On the Workers Free plan: 30 million queried vector dimensions a month and 5 million stored vector dimensions. Cloudflare says the free tier will always allow prototyping",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): On the Workers Free plan: 30 million queried vector dimensions a month and 5 million stored vector dimensions. Cloudflare says the free tier will always allow prototyping",
       "limits_source": "https://developers.cloudflare.com/vectorize/platform/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1542,11 +1542,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 28,
+        "latency_ms": 35,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.109Z"
+        "last_checked_utc": "2026-12-11T04:30:02.544Z"
       }
     },
     {
@@ -1558,7 +1558,7 @@
       "official_url": "https://crawio.com",
       "referral_url": "https://crawio.com/?via=instinctagentai",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free trial of 1,000 credits, no card needed (a trial, not a recurring free plan). Paid plan prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free trial of 1,000 credits, no card needed (a trial, not a recurring free plan). Paid plan prices not verified",
       "limits_source": "https://crawio.com/affiliates/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "Referred customers get 10,000 bonus credits in their first paid month (stated on Crawio's affiliate page)",
@@ -1567,11 +1567,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 212,
+        "latency_ms": 60,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.048Z"
+        "last_checked_utc": "2026-12-11T04:45:02.701Z"
       }
     },
     {
@@ -1583,7 +1583,7 @@
       "official_url": "https://pdflayer.com",
       "referral_url": "https://pdflayer.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-9bbbc0",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 API requests a month, with no time limit and a limited feature set. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 API requests a month, with no time limit and a limited feature set. Paid prices not verified",
       "limits_source": "https://pdflayer.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1592,11 +1592,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 498,
+        "latency_ms": 670,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.378Z"
+        "last_checked_utc": "2026-12-11T04:15:03.193Z"
       }
     },
     {
@@ -1608,7 +1608,7 @@
       "official_url": "https://screenshotlayer.com",
       "referral_url": "https://screenshotlayer.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-52ca41",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 snapshots a month, with no time limit and a limited feature set. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 snapshots a month, with no time limit and a limited feature set. Paid prices not verified",
       "limits_source": "https://screenshotlayer.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1617,11 +1617,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 409,
+        "latency_ms": 859,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.490Z"
+        "last_checked_utc": "2026-12-11T04:30:03.368Z"
       }
     },
     {
@@ -1633,7 +1633,7 @@
       "official_url": "https://weatherstack.com",
       "referral_url": "https://weatherstack.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-d68ebb",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 lookups a month with basic API functionality. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 lookups a month with basic API functionality. Paid prices not verified",
       "limits_source": "https://weatherstack.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1642,11 +1642,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 417,
+        "latency_ms": 292,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.253Z"
+        "last_checked_utc": "2026-12-11T04:45:02.933Z"
       }
     },
     {
@@ -1658,7 +1658,7 @@
       "official_url": "https://mailboxlayer.com",
       "referral_url": "https://mailboxlayer.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-14df0d",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 API requests a month, with no time limit. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 API requests a month, with no time limit. Paid prices not verified",
       "limits_source": "https://mailboxlayer.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1667,11 +1667,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 399,
+        "latency_ms": 597,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.279Z"
+        "last_checked_utc": "2026-12-11T04:15:03.120Z"
       }
     },
     {
@@ -1683,7 +1683,7 @@
       "official_url": "https://numverify.com",
       "referral_url": "https://numverify.com/?utm_source=FirstPromoter&utm_medium=Affiliate&fpr=instinctagentai-e404f5",
       "referral_note": "signup_url is a referral link of the site operator; it does not change the order of results",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 100 API requests a month, with no time limit. Paid prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 100 API requests a month, with no time limit. Paid prices not verified",
       "limits_source": "https://numverify.com/product",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1692,11 +1692,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 469,
+        "latency_ms": 892,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.550Z"
+        "last_checked_utc": "2026-12-11T04:30:03.401Z"
       }
     },
     {
@@ -1707,7 +1707,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://stytch.com",
       "referral_url": "https://stytch.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free tier is listed as always free and includes 10,000 monthly active members, 5 SSO or SCIM connections, 1,000 M2M tokens and 10,000 fingerprints. Past that you pay only for usage, per Stytch. Per-unit rates not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free tier is listed as always free and includes 10,000 monthly active members, 5 SSO or SCIM connections, 1,000 M2M tokens and 10,000 fingerprints. Past that you pay only for usage, per Stytch. Per-unit rates not verified",
       "limits_source": "https://stytch.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1716,11 +1716,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 1039,
+        "latency_ms": 678,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.875Z"
+        "last_checked_utc": "2026-12-11T04:45:03.319Z"
       }
     },
     {
@@ -1731,7 +1731,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://kinde.com",
       "referral_url": "https://kinde.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 10,500 monthly active users, no credit card required. Paid plan prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 10,500 monthly active users, no credit card required. Paid plan prices not verified",
       "limits_source": "https://kinde.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1740,11 +1740,11 @@
       "health": {
         "state": "up",
         "status_code": 202,
-        "latency_ms": 122,
+        "latency_ms": 334,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.002Z"
+        "last_checked_utc": "2026-12-11T04:15:02.857Z"
       }
     },
     {
@@ -1755,7 +1755,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.geoapify.com",
       "referral_url": "https://www.geoapify.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 3,000 credits a day. What one credit buys per API and whether commercial use is allowed on the free plan were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 3,000 credits a day. What one credit buys per API and whether commercial use is allowed on the free plan were not verified",
       "limits_source": "https://www.geoapify.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1764,11 +1764,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 467,
+        "latency_ms": 389,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.548Z"
+        "last_checked_utc": "2026-12-11T04:30:02.898Z"
       }
     },
     {
@@ -1779,7 +1779,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.pexels.com/api/",
       "referral_url": "https://www.pexels.com/api/",
-      "free_tier_and_limits": "As of 2026-11-25 (15 days old, may be stale): not verified",
+      "free_tier_and_limits": "As of 2026-11-25 (16 days old, may be stale): not verified",
       "limits_source": "https://www.pexels.com/api/",
       "last_checked": "2026-11-25",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1788,11 +1788,11 @@
       "health": {
         "state": "degraded",
         "status_code": 403,
-        "latency_ms": 68,
+        "latency_ms": 44,
         "is_healthy": false,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.904Z"
+        "last_checked_utc": "2026-12-11T04:45:02.685Z"
       }
     },
     {
@@ -1803,7 +1803,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.sanity.io/pricing",
       "referral_url": "https://www.sanity.io/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan lists up to 20 user seats, 2 public datasets, 10k documents, 1M API CDN requests per month, 250k API requests per month and 100GB assets. Bandwidth on the free plan was not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan lists up to 20 user seats, 2 public datasets, 10k documents, 1M API CDN requests per month, 250k API requests per month and 100GB assets. Bandwidth on the free plan was not verified",
       "limits_source": "https://www.sanity.io/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1812,11 +1812,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 325,
+        "latency_ms": 783,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.205Z"
+        "last_checked_utc": "2026-12-11T04:15:03.306Z"
       }
     },
     {
@@ -1827,7 +1827,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.convex.dev/pricing",
       "referral_url": "https://www.convex.dev/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free & Starter includes 1M function calls, 0.5 GB database storage, 1 GB file storage, 1 GB database I/O and 1 GB data egress per month, with pay-as-you-go overage rates listed on the page. Overage can be billed, so check the page before enabling it",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free & Starter includes 1M function calls, 0.5 GB database storage, 1 GB file storage, 1 GB database I/O and 1 GB data egress per month, with pay-as-you-go overage rates listed on the page. Overage can be billed, so check the page before enabling it",
       "limits_source": "https://www.convex.dev/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1836,11 +1836,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 371,
+        "latency_ms": 460,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.452Z"
+        "last_checked_utc": "2026-12-11T04:30:02.969Z"
       }
     },
     {
@@ -1851,7 +1851,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.inngest.com/pricing",
       "referral_url": "https://www.inngest.com/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan lists 5 seats, 50k executions and 5 concurrent steps per month, with no credit card required. Usage limits beyond those were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan lists 5 seats, 50k executions and 5 concurrent steps per month, with no credit card required. Usage limits beyond those were not verified",
       "limits_source": "https://www.inngest.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1860,11 +1860,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 283,
+        "latency_ms": 130,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.119Z"
+        "last_checked_utc": "2026-12-11T04:45:02.771Z"
       }
     },
     {
@@ -1875,7 +1875,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://trigger.dev/pricing",
       "referral_url": "https://trigger.dev/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan includes $5 of compute credits per month, 20 concurrent runs, unlimited tasks and 5 team members, with no credit card required. Compute beyond the credit is billed on paid plans",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan includes $5 of compute credits per month, 20 concurrent runs, unlimited tasks and 5 team members, with no credit card required. Compute beyond the credit is billed on paid plans",
       "limits_source": "https://trigger.dev/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1884,11 +1884,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 361,
+        "latency_ms": 516,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.241Z"
+        "last_checked_utc": "2026-12-11T04:15:03.039Z"
       }
     },
     {
@@ -1899,7 +1899,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://pusher.com/channels/pricing/",
       "referral_url": "https://pusher.com/channels/pricing/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Sandbox plan lists 200k messages per day and 100 concurrent connections. Other plan details were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Sandbox plan lists 200k messages per day and 100 concurrent connections. Other plan details were not verified",
       "limits_source": "https://pusher.com/channels/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1908,11 +1908,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 179,
+        "latency_ms": 645,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.260Z"
+        "last_checked_utc": "2026-12-11T04:30:03.154Z"
       }
     },
     {
@@ -1923,7 +1923,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://loops.so/pricing",
       "referral_url": "https://loops.so/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan stores unlimited contacts and includes up to 4,000 marketing and transactional sends per rolling 30 days, per the pricing page footnote. Other limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan stores unlimited contacts and includes up to 4,000 marketing and transactional sends per rolling 30 days, per the pricing page footnote. Other limits were not verified",
       "limits_source": "https://loops.so/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1932,11 +1932,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 265,
+        "latency_ms": 220,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.101Z"
+        "last_checked_utc": "2026-12-11T04:45:02.861Z"
       }
     },
     {
@@ -1947,7 +1947,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.mailjet.com/pricing/",
       "referral_url": "https://www.mailjet.com/pricing/",
-      "free_tier_and_limits": "As of 2026-11-25 (15 days old, may be stale): not verified",
+      "free_tier_and_limits": "As of 2026-11-25 (16 days old, may be stale): not verified",
       "limits_source": "https://www.mailjet.com/pricing/",
       "last_checked": "2026-11-25",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1956,11 +1956,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 127,
+        "latency_ms": 193,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.007Z"
+        "last_checked_utc": "2026-12-11T04:15:02.716Z"
       }
     },
     {
@@ -1971,7 +1971,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.smtp2go.com/pricing/",
       "referral_url": "https://www.smtp2go.com/pricing/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan covers up to 1,000 emails per month. The page says toll-free phone support is limited to 14 days on the free plan. Other limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan covers up to 1,000 emails per month. The page says toll-free phone support is limited to 14 days on the free plan. Other limits were not verified",
       "limits_source": "https://www.smtp2go.com/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -1980,11 +1980,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 236,
+        "latency_ms": 527,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.317Z"
+        "last_checked_utc": "2026-12-11T04:30:03.036Z"
       }
     },
     {
@@ -1995,7 +1995,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://workos.com/pricing",
       "referral_url": "https://workos.com/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): The pricing page lists the first 1M monthly active users as free, then $2,500 a month for each additional 1M. SSO and directory sync connections are billed separately and were not verified here",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): The pricing page lists the first 1M monthly active users as free, then $2,500 a month for each additional 1M. SSO and directory sync connections are billed separately and were not verified here",
       "limits_source": "https://workos.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2004,11 +2004,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 135,
+        "latency_ms": 195,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.971Z"
+        "last_checked_utc": "2026-12-11T04:45:02.836Z"
       }
     },
     {
@@ -2019,7 +2019,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.courier.com/pricing",
       "referral_url": "https://www.courier.com/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Developer plan lists 10,000 sends per month at $0, with journeys, broadcasts and SDKs. Business is $0.005 per send. Other limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Developer plan lists 10,000 sends per month at $0, with journeys, broadcasts and SDKs. Business is $0.005 per send. Other limits were not verified",
       "limits_source": "https://www.courier.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2028,11 +2028,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 172,
+        "latency_ms": 1399,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.052Z"
+        "last_checked_utc": "2026-12-11T04:15:03.922Z"
       }
     },
     {
@@ -2043,7 +2043,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://clarity.microsoft.com/",
       "referral_url": "https://clarity.microsoft.com/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): The product page says free forever with no limits on traffic. Data retention and any fair-use limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): The product page says free forever with no limits on traffic. Data retention and any fair-use limits were not verified",
       "limits_source": "https://clarity.microsoft.com/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2052,11 +2052,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 188,
+        "latency_ms": 579,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.269Z"
+        "last_checked_utc": "2026-12-11T04:30:03.088Z"
       }
     },
     {
@@ -2067,7 +2067,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://pages.cloudflare.com/",
       "referral_url": "https://pages.cloudflare.com/",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan limits per the Pages docs: 500 builds per month, 1 build at a time, 100 custom domains per project, up to 20,000 files per site and 25 MiB per file. Pages Functions count toward Workers request quotas",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan limits per the Pages docs: 500 builds per month, 1 build at a time, 100 custom domains per project, up to 20,000 files per site and 25 MiB per file. Pages Functions count toward Workers request quotas",
       "limits_source": "https://developers.cloudflare.com/pages/platform/limits/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2076,11 +2076,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 133,
+        "latency_ms": 85,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.969Z"
+        "last_checked_utc": "2026-12-11T04:45:02.726Z"
       }
     },
     {
@@ -2091,7 +2091,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://upstash.com/pricing/vector",
       "referral_url": "https://upstash.com/pricing/vector",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan lists 10K daily queries, 1 GB max total data, 200M max vectors times dimensions, up to 1536 dimensions, 100 namespaces and no uptime SLA. Request, storage and bandwidth price are listed as free on the plan",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan lists 10K daily queries, 1 GB max total data, 200M max vectors times dimensions, up to 1536 dimensions, 100 namespaces and no uptime SLA. Request, storage and bandwidth price are listed as free on the plan",
       "limits_source": "https://upstash.com/pricing/vector",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2100,11 +2100,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 285,
+        "latency_ms": 462,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.165Z"
+        "last_checked_utc": "2026-12-11T04:15:02.985Z"
       }
     },
     {
@@ -2115,7 +2115,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://nhost.io/pricing",
       "referral_url": "https://nhost.io/pricing",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan lists 1 project (paused after 1 week of inactivity), 1 GB database, 1 GB storage and 5 GB egress. Other limits were not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan lists 1 project (paused after 1 week of inactivity), 1 GB database, 1 GB storage and 5 GB egress. Other limits were not verified",
       "limits_source": "https://nhost.io/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2124,11 +2124,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 222,
+        "latency_ms": 303,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.303Z"
+        "last_checked_utc": "2026-12-11T04:30:02.812Z"
       }
     },
     {
@@ -2139,7 +2139,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://scrapingant.com",
       "referral_url": "https://scrapingant.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 10,000 API credits per month, renewed monthly, no credit card, 1 concurrent request and domain restrictions. A plain HTML request costs 1 credit; headless Chrome costs 10",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 10,000 API credits per month, renewed monthly, no credit card, 1 concurrent request and domain restrictions. A plain HTML request costs 1 credit; headless Chrome costs 10",
       "limits_source": "https://scrapingant.com/web-scraping-api",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2148,11 +2148,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 614,
+        "latency_ms": 416,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.450Z"
+        "last_checked_utc": "2026-12-11T04:45:03.057Z"
       }
     },
     {
@@ -2163,7 +2163,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://dash.cloudflare.com/sign-up",
       "referral_url": "https://dash.cloudflare.com/sign-up",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Workers Free: 5 million rows read per day, 100,000 rows written per day, 5 GB total storage. Workers Paid adds usage pricing above included amounts",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Workers Free: 5 million rows read per day, 100,000 rows written per day, 5 GB total storage. Workers Paid adds usage pricing above included amounts",
       "limits_source": "https://developers.cloudflare.com/d1/platform/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2172,11 +2172,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 131,
+        "latency_ms": 209,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.011Z"
+        "last_checked_utc": "2026-12-11T04:15:02.732Z"
       }
     },
     {
@@ -2187,7 +2187,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://hookdeck.com",
       "referral_url": "https://hookdeck.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Developer plan $0 per month: up to 10,000 events a month and 3-day retention; extra events are metered on paid plans, Team starts at $39 per month. Other limits not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Developer plan $0 per month: up to 10,000 events a month and 3-day retention; extra events are metered on paid plans, Team starts at $39 per month. Other limits not verified",
       "limits_source": "https://hookdeck.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2196,11 +2196,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 259,
+        "latency_ms": 397,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.340Z"
+        "last_checked_utc": "2026-12-11T04:30:02.906Z"
       }
     },
     {
@@ -2211,7 +2211,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://tidbcloud.com",
       "referral_url": "https://tidbcloud.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Starter: free monthly allowance of 25 GiB row storage, 25 GiB columnar storage and 250M Request Units, per organization across up to five eligible instances. Rates beyond the allowance are listed on the page",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Starter: free monthly allowance of 25 GiB row storage, 25 GiB columnar storage and 250M Request Units, per organization across up to five eligible instances. Rates beyond the allowance are listed on the page",
       "limits_source": "https://www.pingcap.com/tidb-cloud-pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2220,11 +2220,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 627,
+        "latency_ms": 568,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.463Z"
+        "last_checked_utc": "2026-12-11T04:45:03.209Z"
       }
     },
     {
@@ -2235,7 +2235,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://imagekit.io",
       "referral_url": "https://imagekit.io",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Forever free plan $0 per month lists 20 GB bandwidth and 3 GB DAM storage. Other limits (such as purge requests) were not read reliably, not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Forever free plan $0 per month lists 20 GB bandwidth and 3 GB DAM storage. Other limits (such as purge requests) were not read reliably, not verified",
       "limits_source": "https://imagekit.io/plans/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2244,11 +2244,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 279,
+        "latency_ms": 457,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.159Z"
+        "last_checked_utc": "2026-12-11T04:15:02.980Z"
       }
     },
     {
@@ -2259,7 +2259,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://supertokens.com",
       "referral_url": "https://supertokens.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Managed service is free under 5K monthly active users, then $0.02 per MAU on the listed plan. Self-hosting the open source features is free with no listed limit. Add-ons such as multi-factor auth are priced separately ($0.01 per MAU, $100 minimum listed)",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Managed service is free under 5K monthly active users, then $0.02 per MAU on the listed plan. Self-hosting the open source features is free with no listed limit. Add-ons such as multi-factor auth are priced separately ($0.01 per MAU, $100 minimum listed)",
       "limits_source": "https://supertokens.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2268,11 +2268,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 302,
+        "latency_ms": 395,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.383Z"
+        "last_checked_utc": "2026-12-11T04:30:02.904Z"
       }
     },
     {
@@ -2283,7 +2283,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://mailtrap.io",
       "referral_url": "https://mailtrap.io",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Email Live Sending free plan is $0 per month with up to 4,000 emails and 150 emails per day. Email Sandbox and Email Marketing have separate free plans that were not read here. Paid plan prices not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Email Live Sending free plan is $0 per month with up to 4,000 emails and 150 emails per day. Email Sandbox and Email Marketing have separate free plans that were not read here. Paid plan prices not verified",
       "limits_source": "https://mailtrap.io/pricing/",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2292,11 +2292,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 335,
+        "latency_ms": 120,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:03.171Z"
+        "last_checked_utc": "2026-12-11T04:45:02.761Z"
       }
     },
     {
@@ -2307,7 +2307,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://umami.is",
       "referral_url": "https://umami.is",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Hobby plan is $0 per month and includes 100K events with 6 months of data retention; Pro starts at 1 million events. Other Hobby limits (such as number of websites) were not read here, not verified",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Hobby plan is $0 per month and includes 100K events with 6 months of data retention; Pro starts at 1 million events. Other Hobby limits (such as number of websites) were not read here, not verified",
       "limits_source": "https://umami.is/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "See the verified price note and source (details not otherwise verified)",
@@ -2316,11 +2316,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 341,
+        "latency_ms": 432,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T05:00:03.221Z"
+        "last_checked_utc": "2026-12-11T04:15:02.955Z"
       }
     },
     {
@@ -2331,7 +2331,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://www.trychannel3.com",
       "referral_url": "https://www.trychannel3.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): 1,000 free credits every month; extra credits billed as used at $0.007 each. /search, /browse, /image-search, /similar and /lookup cost 1 credit per call; /brands, /websites, /products and /categories are free",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): 1,000 free credits every month; extra credits billed as used at $0.007 each. /search, /browse, /image-search, /similar and /lookup cost 1 credit per call; /brands, /websites, /products and /categories are free",
       "limits_source": "https://channel3.mintlify.dev/docs/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "None listed",
@@ -2340,11 +2340,11 @@
       "health": {
         "state": "up",
         "status_code": 301,
-        "latency_ms": 155,
+        "latency_ms": 183,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:30:03.236Z"
+        "last_checked_utc": "2026-12-11T04:30:02.692Z"
       }
     },
     {
@@ -2355,7 +2355,7 @@
       "signup_url_is_referral": false,
       "official_url": "https://serpapi.com",
       "referral_url": "https://serpapi.com",
-      "free_tier_and_limits": "As of 2026-12-07 (3 days old): Free plan: 250 searches per month, 50 throughput per hour. Paid plans start at $25 per month for 1,000 searches",
+      "free_tier_and_limits": "As of 2026-12-07 (4 days old): Free plan: 250 searches per month, 50 throughput per hour. Paid plans start at $25 per month for 1,000 searches",
       "limits_source": "https://serpapi.com/pricing",
       "last_checked": "2026-12-07",
       "user_bonus_description": "None listed",
@@ -2364,11 +2364,11 @@
       "health": {
         "state": "up",
         "status_code": 200,
-        "latency_ms": 137,
+        "latency_ms": 76,
         "is_healthy": true,
         "reachable": true,
         "rate_limited": false,
-        "last_checked_utc": "2026-12-10T04:45:02.973Z"
+        "last_checked_utc": "2026-12-11T04:45:02.717Z"
       }
     }
   ]
