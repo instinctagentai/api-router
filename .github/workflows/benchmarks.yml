@@ -23,7 +23,7 @@ jobs:
             echo
             echo "Status rule: up = HTTP 200-399; degraded = the host answered but the probe URL returned a 4xx (often just a path that needs a key); rate_limited = 429; down = 5xx or no answer. Full rule: https://api-router.instinctagentai.workers.dev/uptime"
             echo
-            echo "Generated $(date -u +%Y-%m-%dT%H:%M:%SZ). Bonus descriptions are unverified unless bonus_verified is true."
+            echo "Some signup or credit links are referral links of the site operator. Bonus descriptions are unverified unless bonus_verified is true. Generated $(date -u +%Y-%m-%dT%H:%M:%SZ)."
           } > benchmarks/latest.md
       - name: Commit
         run: |
