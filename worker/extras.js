@@ -223,22 +223,28 @@ export async function handleMarkdown(req, u) {
   const rl = await rateLimit(req);
   const hd = { "x-ratelimit-limit": String(DAILY_LIMIT), "x-ratelimit-remaining": String(rl.remaining) };
   if (!rl.ok) return J({ error: "daily free limit reached", limit_per_day: DAILY_LIMIT, resets: "00:00 UTC" }, 429, hd);
+  const fetchFailed = (e) => { const to = e && (e.name === "TimeoutError" || e.name === "AbortError"); return J({ error: "fetch failed", error_kind: to ? "timeout" : "unreachable", next_step: to ? "The site did not answer within 8 seconds. Retry later, or call check_url to see whether the host answers at all." : "The host could not be reached from our network (DNS or connection failed). Check the address for typos, or retry later." }, 502, hd); };
   let r;
   try { r = await fetch(t.href, { redirect: "manual", headers: { "user-agent": "api-router-markdown/1.0 (+" + BASE + ")", accept: "text/html,application/xhtml+xml" }, signal: AbortSignal.timeout(8000) }); }
-  catch (e) { return J({ error: "fetch failed" }, 502, hd); }
+  catch (e) { return fetchFailed(e); }
   if (r.status >= 300 && r.status < 400) {
     const loc = r.headers.get("location");
     let nt; try { nt = new URL(loc, t.href); } catch (e) { return J({ error: "bad redirect" }, 502, hd); }
     if (!/^https?:$/.test(nt.protocol) || blockedHost(nt.hostname) || (nt.port && !["80", "443"].includes(nt.port))) return J({ error: "redirect target not allowed" }, 400, hd);
     try { r = await fetch(nt.href, { redirect: "manual", headers: { "user-agent": "api-router-markdown/1.0", accept: "text/html" }, signal: AbortSignal.timeout(8000) }); t = nt; }
-    catch (e) { return J({ error: "fetch failed" }, 502, hd); }
-    if (r.status >= 300 && r.status < 400) return J({ error: "too many redirects" }, 502, hd);
+    catch (e) { return fetchFailed(e); }
+    if (r.status >= 300 && r.status < 400) return J({ error: "too many redirects", error_kind: "redirect_loop", next_step: "The page redirects more than once. Call check_url to see the redirect chain and use the final URL." }, 502, hd);
   }
-  if (!r.ok) return J({ error: "upstream returned " + r.status }, 502, hd);
+  if (!r.ok) {
+    const s = r.status;
+    const kind = s === 404 ? "not_found" : s === 401 || s === 403 ? "upstream_refused" : s === 429 ? "upstream_rate_limited" : s >= 500 ? "upstream_error" : "unknown";
+    const next = kind === "not_found" ? "No page at this URL. Check the address for typos, or call check_url to see where it redirects." : kind === "upstream_refused" ? "The site answered but refused the request. Some sites block automated fetches; that is the site's choice and this tool does not bypass it. If you need the page, open it in a browser." : kind === "upstream_rate_limited" ? "The site is rate limiting requests right now. Retry later." : kind === "upstream_error" ? "The site returned a server error. Retry later." : "The site returned an unexpected status. Call check_url for the status and redirect chain.";
+    return J({ error: "upstream returned " + s, error_kind: kind, upstream_status: s, next_step: next }, 502, hd);
+  }
   const ct = r.headers.get("content-type") || "";
-  if (!/text\/html|application\/xhtml|text\/plain/i.test(ct)) return J({ error: "unsupported content type: " + ct.split(";")[0] }, 415, hd);
+  if (!/text\/html|application\/xhtml|text\/plain/i.test(ct)) return J({ error: "unsupported content type: " + ct.split(";")[0], error_kind: "non_html", next_step: "This tool converts HTML or plain-text pages only. Call check_url to confirm a URL's content type before converting." }, 415, hd);
   const buf = await r.arrayBuffer();
-  if (buf.byteLength > 1500000) return J({ error: "page too large (max 1.5 MB)" }, 413, hd);
+  if (buf.byteLength > 1500000) return J({ error: "page too large (max 1.5 MB)", error_kind: "too_large", next_step: "Pages over 1.5 MB are not converted. Link a smaller page or a section of it." }, 413, hd);
   const html = new TextDecoder("utf-8", { fatal: false }).decode(buf);
   const out = /text\/plain/i.test(ct) ? { title: "", markdown: html } : htmlToMarkdown(html, t.href);
   const fmt = u.searchParams.get("format");
