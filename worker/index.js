@@ -43,6 +43,12 @@ async function probe(p, again) {
     if (/subrequest|too many/i.test(String(e && e.message))) return { state: "unknown", status_code: 0, latency_ms: 0, is_healthy: false, reachable: false, rate_limited: false, skipped: true, last_checked_utc: new Date().toISOString() };
     return { state: "down", status_code: 0, latency_ms: Date.now() - t, is_healthy: false, reachable: false, rate_limited: false, last_checked_utc: new Date().toISOString() }; }
 }
+// Content-page family ("/answers", "/best.md", ...) for per-class page counts; null for the API, MCP and discovery paths.
+const pageFamily = (p) => { const md = p.endsWith(".md"), q = p.replace(/\.md$/, ""); if (q === "/" || q.startsWith("/v1/") || q.startsWith("/mcp") || q.startsWith("/.well-known") || /\.(json|txt|xml)$/.test(q)) return null; const seg = q.split("/")[1]; return seg ? "/" + seg.slice(0, 30) + (md ? ".md" : "") : null; };
+// Hostname only of an outside Referer (never the path or query), for where page visits come from.
+const refHost = (req, u) => { try { const h = new URL(req.headers.get("referer") || "").hostname.toLowerCase(); return h && h !== u.hostname ? h.slice(0, 45) : ""; } catch (e) { return ""; } };
+// Page family of a same-site Referer on /go/ clicks, so clicks can be tied to the page type that sent them.
+const refFamily = (req, u) => { try { const r = new URL(req.headers.get("referer") || ""); return r.hostname === u.hostname ? pageFamily(r.pathname) : ""; } catch (e) { return ""; } };
 const worker = {
   async fetch(req, env, ctx) {
     const u = new URL(req.url);
@@ -54,7 +60,7 @@ const worker = {
       const gp = partners.providers.find((y) => y.id === u.pathname.slice(4).replace(/\/+$/, ""));
       if (!gp) return new Response("Not found", { status: 404 });
       const gua = req.headers.get("user-agent") || "";
-      if (ctx && !gua.startsWith("api-router-internal")) record(env, ctx, [{ kind: "click:outside", key: gp.id }, { kind: "click_client", key: family(gua) }]);
+      if (ctx && !gua.startsWith("api-router-internal")) { const gf = refFamily(req, u); record(env, ctx, [{ kind: "click:outside", key: gp.id }, { kind: "click_client", key: family(gua) }, ...(gf ? [{ kind: "click_from", key: gf + "|" + family(gua) }] : [])]); }
       return new Response(null, { status: 302, headers: { location: gp.referral_url || gp.signup_url, "cache-control": "no-store", "referrer-policy": "no-referrer", "x-robots-tag": "noindex" } });
     }
     if (ctx && req.method !== "OPTIONS" && (KNOWN.has(u.pathname) || u.pathname === "/free-tiers" || u.pathname.startsWith("/alerts") || u.pathname.startsWith("/answers/") || u.pathname.startsWith("/best/") || u.pathname.startsWith("/vs/") || u.pathname.startsWith("/ending/") || u.pathname.replace(/\.md$/, "") === "/llm-limits" || u.pathname === "/ar" || u.pathname.startsWith("/ar/") || u.pathname === "/newsletter" || u.pathname.replace(/\.md$/, "") === "/weekly" || u.pathname.replace(/\.md$/, "").replace(/\/+$/, "") === "/ask" || u.pathname.startsWith("/ask/") || /^\/compare(\/(llm|scraping|proxy|gpu|pdf|monitoring))?(\.md)?$/.test(u.pathname.replace(/\/+$/, "")))) {
@@ -62,7 +68,8 @@ const worker = {
       const who = ua.startsWith("api-router-internal") ? "internal" : "outside";
       const cip = req.headers.get("cf-connecting-ip") || "", cls = family(ua);
       const caller = (calls, mcp) => who === "outside" && cip ? [{ kind: "caller", cls, ip: cip, ua: ua.slice(0, 200), calls, mcp }] : [];
-      record(env, ctx, [{ kind: "path:" + who, key: u.pathname }, { kind: "client:" + who, key: cls }, ...caller(1, 0)]);
+      const pf = pageFamily(u.pathname), rh = who === "outside" && pf ? refHost(req, u) : "";
+      record(env, ctx, [{ kind: "path:" + who, key: u.pathname }, { kind: "client:" + who, key: cls }, ...caller(1, 0), ...(pf ? [{ kind: "page_client:" + who, key: pf + "|" + cls }] : []), ...(rh ? [{ kind: "referrer:outside", key: rh + "|" + cls }] : [])]);
       const srcTag = (u.searchParams.get("src") || "").toLowerCase(); if (who === "outside" && ["devto", "github", "so", "forum", "directory", "skill", "social", "email", "other"].includes(srcTag)) record(env, ctx, [{ kind: "src", key: srcTag + "|" + cls }]);
       evt = (key) => key.startsWith("feedback:") ? record(env, ctx, [{ kind: who === "outside" ? "feedback" : "feedback_internal", key: key.slice(9) }]) : key === "rl429_caller" ? record(env, ctx, who === "outside" && cip ? [{ kind: "rl_caller", cls, ip: cip, ua: ua.slice(0, 200) }] : []) : key.startsWith("topic_need:") ? record(env, ctx, [{ kind: "topicneed:" + who, key: key.slice(11) }]) : record(env, ctx, [{ kind: "mcp:" + who, key }, ...(key.startsWith("tool:") ? caller(0, 1) : []), ...(key.startsWith("tool:") ? [{ kind: "toolcalls:" + who + ":client", key: cls }] : [])]);
     }
