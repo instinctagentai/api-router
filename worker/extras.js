@@ -285,7 +285,7 @@ export async function handleCheckQuote(req) {
   if (text === null && typeof b.url === "string") {
     const r = await handleMarkdown(new Request(BASE + "/v1/page-to-markdown", { method: "POST", headers: { "content-type": "application/json", "cf-connecting-ip": req.headers.get("cf-connecting-ip") || "unknown" }, body: JSON.stringify({ url: b.url }) }), new URL(BASE + "/v1/page-to-markdown"));
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) return J({ error: "could not fetch url: " + (j.error || r.status) }, r.status === 429 ? 429 : 502);
+    if (!r.ok) return J({ error: "could not fetch url: " + (j.error || r.status) }, [400, 429].includes(r.status) ? r.status : 502);
     text = j.markdown || ""; source = j.url;
   }
   if (text === null) return J({ error: "provide text or url" }, 400);
