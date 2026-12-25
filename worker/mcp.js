@@ -12,13 +12,20 @@ const SOURCE = { name: "api-router (free, no API key)", url: BASE };
 const withSource = (t) => { try { const j = JSON.parse(t); if (j && typeof j === "object" && !Array.isArray(j) && !j.source) { j.source = SOURCE; return JSON.stringify(j); } } catch {} return t; };
 const route = (n, a) => GETR[n] ? GETR[n](a) : n === "best_route" ? `/v1/best-route?task=${encodeURIComponent(a.task)}&budget=${a.budget || "low"}` : n === "catalog" ? "/v1/catalog" : n === "check_url" ? `/v1/check-url?url=${encodeURIComponent(a.url)}` : n === "page_meta" ? `/v1/page-meta?url=${encodeURIComponent(a.url)}` : n === "page_to_markdown" ? `/v1/page-to-markdown?url=${encodeURIComponent(a.url)}&format=md` : `/v1/health-route?category=${encodeURIComponent(a.category)}`;
 const out = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", ...CORS } });
+// Match only the two observed unsupported probe-name formats. A matching
+// name is a traffic signature, not proof of who sent the request.
+function knownProbeKind(name) {
+  if (name === "__mcp_index_nonexistent__") return "index_nonexistent";
+  if (typeof name === "string" && name.length === 41 && /^__verifymcp_auth_probe_[0-9a-f]{16}__$/.test(name)) return "auth_probe";
+  return null;
+}
 async function one(m, dispatch, ip, ask, onEvent) {
   if (m.method === "initialize") return { jsonrpc: "2.0", id: m.id, result: { protocolVersion: (m.params && m.params.protocolVersion) || "2025-03-26", capabilities: { tools: {} }, serverInfo: { name: "mcp-api-router", version: "0.2.10" }, instructions: "Compare AI and developer API providers by free tier, health and latency, plus free json_repair, page_to_markdown, check_quote, check_url, check_email and simple converters for time zones, units and currency. Some provider links are referral links; they are labelled in referral_url." } };
   if (m.method === "ping") return { jsonrpc: "2.0", id: m.id, result: {} };
   if (m.method === "tools/list") return { jsonrpc: "2.0", id: m.id, result: { tools: ask ? ASK_TOOLS : TOOLS } };
   if (m.method === "tools/call") {
     const name = (m.params && BACK[m.params.name]) || (m.params && m.params.name), a = (m.params && m.params.arguments) || {};
-    if (!TOOLS.find((t) => t.name === name)) { if (onEvent) { try { const un = String(name || "").toLowerCase(); onEvent("unknown_tool:" + (/^[a-z][a-z0-9_]{2,31}$/.test(un) ? un : "invalid")); } catch {} } return { jsonrpc: "2.0", id: m.id, error: { code: -32602, message: "unknown tool" } }; }
+    if (!TOOLS.find((t) => t.name === name)) { if (onEvent && !knownProbeKind(name)) { try { const un = String(name || "").toLowerCase(); onEvent("unknown_tool:" + (/^[a-z][a-z0-9_]{2,31}$/.test(un) ? un : "invalid")); } catch {} } return { jsonrpc: "2.0", id: m.id, error: { code: -32602, message: "unknown tool" } }; }
     const spec = TOOLS.find((t) => t.name === name);
     const missing = (((spec && spec.inputSchema) || {}).required || []).filter((k) => a[k] === undefined || a[k] === null || a[k] === "");
     if (missing.length) {
@@ -50,7 +57,10 @@ export async function handleMcp(req, dispatch, onEvent, ask) {
   if (req.method !== "POST") return new Response("Method Not Allowed", { status: 405, headers: { ...CORS, allow: "POST, OPTIONS" } });
   let body; try { body = await req.json(); } catch { return out({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "parse error" } }, 400); }
   const ip = req.headers.get("cf-connecting-ip");
-  if (onEvent) { try { for (const m of (Array.isArray(body) ? body : [body])) { onEvent(m && m.method === "tools/call" ? "tool:" + String(m.params && m.params.name).slice(0, 40) : "method:" + String(m && m.method).slice(0, 40)); if (m && m.method === "tools/call" && m.params && m.params.arguments) { const a = m.params.arguments, n = m.params.name; if (n === "best_route" && ["inference", "scraping", "gpu", "storage", "proxy", "pdf", "monitoring"].includes(a.task)) onEvent("arg:best_route:" + a.task); if (n === "find_fastest_healthy_provider" && ["llm", "scraping", "proxy", "gpu"].includes(a.category)) onEvent("arg:fastest:" + a.category); } } } catch {} }
+  if (onEvent) { try { for (const m of (Array.isArray(body) ? body : [body])) {
+    const probe = m?.method === "tools/call" ? knownProbeKind(m.params?.name) : null;
+    if (probe) { onEvent("probe:" + probe); continue; }
+    onEvent(m && m.method === "tools/call" ? "tool:" + String(m.params && m.params.name).slice(0, 40) : "method:" + String(m && m.method).slice(0, 40)); if (m && m.method === "tools/call" && m.params && m.params.arguments) { const a = m.params.arguments, n = m.params.name; if (n === "best_route" && ["inference", "scraping", "gpu", "storage", "proxy", "pdf", "monitoring"].includes(a.task)) onEvent("arg:best_route:" + a.task); if (n === "find_fastest_healthy_provider" && ["llm", "scraping", "proxy", "gpu"].includes(a.category)) onEvent("arg:fastest:" + a.category); } } } catch {} }
   if (Array.isArray(body)) {
     const rs = (await Promise.all(body.map((m) => one(m, dispatch, ip, ask, onEvent)))).filter(Boolean);
     return rs.length ? out(rs) : new Response(null, { status: 202, headers: CORS });
