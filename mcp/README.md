@@ -31,6 +31,18 @@ Add the MCP server (no API key):
 
 Question-style names (same tools): `npx -y mcp-api-router --names=ask` or set `MCP_API_ROUTER_NAMES=ask`. Remote: https://api-router.instinctagentai.workers.dev/mcp and /mcp/ask. JSON results include a `source` field with the service name and URL.
 
+### First tool call
+
+Run `convert_units` with these arguments to convert 10 km to miles:
+
+```json
+{"value":10,"from":"km","to":"mi"}
+```
+
+Expect about 6.214 miles. For tools with required inputs, use the tool's
+`inputSchema.required` fields from `tools/list` to build `arguments`; don't
+send an empty `arguments` object for those tools.
+
 ## Disclosure
 Some provider signup links are referral links. Results include a referral_url and a bonus field; the author may earn a commission if you sign up through them. Every result also lists the plain facts (free tier, health, latency) so you can compare without using any link.
 
