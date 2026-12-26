@@ -23,7 +23,7 @@ async function one(m, dispatch, ip, ask, onEvent) {
     const missing = (((spec && spec.inputSchema) || {}).required || []).filter((k) => a[k] === undefined || a[k] === null || a[k] === "");
     if (missing.length) {
       if (onEvent) { try { onEvent("toolerr:" + name + ":4xx"); onEvent("toolerrargs:" + name + ":" + (Object.keys(a).length ? "has_args" : "empty_args")); } catch {} }
-      return { jsonrpc: "2.0", id: m.id, result: { content: [{ type: "text", text: JSON.stringify({ error: "missing required argument: " + missing.join(", "), tool: name, how_to_fix: "Pass every required argument from the tool schema (see tools/list). Example: call " + name + " with " + missing.map((k) => k + "=<value>").join(", ") + ".", note: "No request was made and no daily rate limit was used.", source: SOURCE }) }], isError: true } };
+      return { jsonrpc: "2.0", id: m.id, result: { content: [{ type: "text", text: JSON.stringify({ status: 400, error: "missing required argument: " + missing.join(", "), tool: name, how_to_fix: "Pass every required argument from the tool schema (see tools/list). Example: call " + name + " with " + missing.map((k) => k + "=<value>").join(", ") + ".", note: "No request was made and no daily rate limit was used.", source: SOURCE }) }], isError: true } };
     }
     if (name === "send_feedback") {
       const k = String(a.kind || "other"), kind = ["missing_provider", "wrong_data", "other"].includes(k) ? k : "other";
