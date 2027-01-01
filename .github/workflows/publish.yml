@@ -5,6 +5,9 @@ on:
     paths:
       - ".github/workflows/publish.yml"
       - "mcp/package.json"
+permissions:
+  contents: read
+  id-token: write
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -17,9 +20,15 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
+      # Trusted publishing needs npm CLI 11.5.1 or later and Node 22.14.0 or later.
+      # https://docs.npmjs.com/trusted-publishers/
+      - name: Use an npm CLI that supports trusted publishing
+        run: npm install -g npm@^11.5.1
+      # No NODE_AUTH_TOKEN: the npm CLI detects the GitHub Actions OIDC environment
+      # and exchanges it for a short-lived publish token. With trusted publishing,
+      # provenance is generated automatically, so no --provenance flag is needed.
+      # https://docs.npmjs.com/generating-provenance-statements/
       - name: Publish if this version is not on npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           V=$(node -p "require('./package.json').version")
           if npm view mcp-api-router@$V version >/dev/null 2>&1; then echo "already published"; else npm publish --access public; fi
