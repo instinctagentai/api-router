@@ -2,6 +2,10 @@
 
 The router is free and needs no API key. Some provider links in its answers are referral links of the operator; each result carries `referral_url` and `user_bonus_description` (with `bonus_verified`).
 
+## Worked multi-step examples
+
+`multi-step-workflows.md` has three chains tested against the live router: choose a provider, check it is up and price it in your currency; check a claim before you repeat it; repair and validate model JSON before acting on it. Each one includes the real responses and the failure shapes.
+
 ## Claude Desktop (local, stdio)
 
 ```json
